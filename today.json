@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-27T07:00:02.354588+00:00",
-  "previous_generated": "2026-11-26T07:00:01.967088+00:00",
-  "standfirst": "This issue covers three Claude Code releases, Google's push to personalise Search, and a handful of ChatGPT demos and open-source tools you can try this week.",
+  "generated": "2026-11-30T07:00:01.812730+00:00",
+  "previous_generated": "2026-11-27T07:00:02.354588+00:00",
+  "standfirst": "This issue is about practical ChatGPT habits, customer stories from OpenAI, and a few skills and converters you can try in an afternoon.",
   "digest": [
-    "Claude Code shipped three releases this week. Version 2.1.332 lets MCP servers offer skills, 2.1.331 adds Code Mode on Bedrock, Google Cloud and Foundry, and 2.1.330 adds a built-in mod that draws charts on request.",
-    "For a consultant, the Bedrock and Foundry support matters most when a client must keep AI inside its own cloud. Google also let users connect Wallet, Drive and Gemini to Search, so expect privacy questions about it.",
-    "On the tools side, Firecrawl, AFFiNE and AutoClip are the easiest to point a client at, though Firecrawl needs an engineer. The Watch section has short ChatGPT clips you can try in a minute, and a Fireship breakdown of Gemini 4 Neon."
+    "A quiet few days for model and product releases. The pool holds no new Claude Code version since the three covered last time, so the Claude Code items from that issue still stand.",
+    "The useful material is about how people use these tools. OpenAI published short clips on connecting a calendar, budgeting in ChatGPT and keeping projects moving with a dot while you are away. All take minutes to try and make good demos for a client who has not used AI at work.",
+    "Four customer stories show where clients are heading: sales research at Clay, support automation at Richpanel, proposals at Intentful and in-house legal teams. The numbers come from the vendors, so treat them as claims. On the tools side, diagram-design and last30days are skills you can install in Claude Code, and markitdown converts office files into text that AI tools read well."
   ],
   "sections": [
     {
@@ -13,44 +13,52 @@
       "title": "Watch",
       "items": [
         {
-          "title": "Codex plugin turns a reference image into editable SVG and 3D",
-          "url": "https://www.youtube.com/watch?v=1u0hTd86_HU",
-          "source": "OpenAI",
-          "published": "2026-11-24T21:32:42+00:00",
-          "summary": "A newcomer turns a reference image into an editable graphic and 3D model, then changes it by asking in plain language. Needs Codex.",
-          "thumbnail": "https://i.ytimg.com/vi/1u0hTd86_HU/mqdefault.jpg"
+          "title": "The AI Advantage shares five changes to how it uses AI",
+          "url": "https://www.youtube.com/watch?v=ctv66dKRWnU",
+          "source": "The AI Advantage",
+          "published": "2026-11-27T13:50:03+00:00",
+          "summary": "Covers a 'context sandwich' prompting method, the channel's animation workflow and a Loom-style screen recorder built with AI. Ideas you can copy today.",
+          "thumbnail": "https://i.ytimg.com/vi/ctv66dKRWnU/mqdefault.jpg"
         },
         {
-          "title": "Fireship explains why Gemini 4 Neon outscores Google's own flagship",
-          "url": "https://www.youtube.com/watch?v=jP9yjEDlc4k",
-          "source": "Fireship",
-          "published": "2026-11-23T19:14:30+00:00",
-          "summary": "A short breakdown of Google's mid-tier model beating its three-week-old flagship. Useful context if clients ask which Gemini to use; no setup needed.",
-          "thumbnail": "https://i.ytimg.com/vi/jP9yjEDlc4k/mqdefault.jpg"
+          "title": "OpenAI shows how a dot keeps projects moving while you are away",
+          "url": "https://www.youtube.com/watch?v=A4UNP-axGHU",
+          "source": "OpenAI",
+          "published": "2026-11-25T18:21:11+00:00",
+          "summary": "A user shares copyable prompts that have a dot watch projects, flag what needs attention and line up approvals while away.",
+          "thumbnail": "https://i.ytimg.com/vi/A4UNP-axGHU/mqdefault.jpg"
         },
         {
-          "title": "ChatGPT can check a price daily and tell you when it drops",
-          "url": "https://www.youtube.com/shorts/asUuxCqj0GE",
+          "title": "Finances in ChatGPT: a beginner's guide to budgets and subscriptions",
+          "url": "https://www.youtube.com/watch?v=hwKct_1ilEQ",
           "source": "OpenAI",
-          "published": "2026-11-24T01:36:38+00:00",
-          "summary": "A short clip with a copyable prompt that asks ChatGPT to track an item's price and report drops. Takes a minute to try.",
-          "thumbnail": "https://i.ytimg.com/vi/asUuxCqj0GE/mqdefault.jpg"
+          "published": "2026-11-25T14:00:28+00:00",
+          "summary": "Walks through connecting a bank account, reviewing subscriptions and building a budget. Personal use mostly; check data rules before suggesting it to clients.",
+          "thumbnail": "https://i.ytimg.com/vi/hwKct_1ilEQ/mqdefault.jpg"
         },
         {
-          "title": "ChatGPT browses local sites and helps book a family day out",
-          "url": "https://www.youtube.com/watch?v=4MFBNFyBmQg",
+          "title": "ChatGPT finds a later meeting time once your calendar is connected",
+          "url": "https://www.youtube.com/watch?v=Faoam45LT-Q",
           "source": "OpenAI",
-          "published": "2026-11-24T17:14:01+00:00",
-          "summary": "Describe what you want and ChatGPT searches local information and helps with bookings. Consumer-focused, but shows the browsing agent in plain terms.",
-          "thumbnail": "https://i.ytimg.com/vi/4MFBNFyBmQg/mqdefault.jpg"
+          "published": "2026-11-24T17:13:58+00:00",
+          "summary": "A short clip showing ChatGPT reading a connected calendar and proposing a new slot. Needs the calendar connector switched on; takes a few minutes.",
+          "thumbnail": "https://i.ytimg.com/vi/Faoam45LT-Q/mqdefault.jpg"
         },
         {
-          "title": "ChatGPT explains a photo and flags what to double-check",
-          "url": "https://www.youtube.com/watch?v=2DUJ2whBJRM",
-          "source": "OpenAI",
-          "published": "2026-11-24T17:14:03+00:00",
-          "summary": "Snap a photo and ask what you are looking at; ChatGPT also points out details worth verifying. Easy to try on a phone.",
-          "thumbnail": "https://i.ytimg.com/vi/2DUJ2whBJRM/mqdefault.jpg"
+          "title": "Matthew Berman ranks AI models for coding in a tier list",
+          "url": "https://www.youtube.com/watch?v=iA0ns69dZGM",
+          "source": "Matthew Berman",
+          "published": "2026-11-25T19:28:41+00:00",
+          "summary": "A tier list of coding models. Useful if a client asks which model to pick for development work; nothing to set up.",
+          "thumbnail": "https://i.ytimg.com/vi/iA0ns69dZGM/mqdefault.jpg"
+        },
+        {
+          "title": "The AI Advantage tests whether Astra 6.2 Medium is actually good",
+          "url": "https://www.youtube.com/shorts/5q3MN0krFWw",
+          "source": "The AI Advantage",
+          "published": "2026-11-23T18:07:41+00:00",
+          "summary": "A short hands-on verdict on the Astra 6.2 Medium model. Good for forming a quick opinion before clients ask; no setup needed.",
+          "thumbnail": "https://i.ytimg.com/vi/5q3MN0krFWw/mqdefault.jpg"
         }
       ]
     },
@@ -59,35 +67,35 @@
       "title": "New models and tools",
       "items": [
         {
-          "title": "Claude Code 2.1.332 adds skills from MCP servers in beta",
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332",
-          "source": "Claude Code releases",
-          "published": "2026-11-25T01:32:14+00:00",
-          "summary": "Skills offered by connected MCP servers now appear in the / menu as server:skill, plus a new hook that can block inline shell commands.",
+          "title": "Clay uses Codex and ChatGPT to help sales teams research deals",
+          "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+          "source": "OpenAI",
+          "published": "2026-11-24T00:00:00+00:00",
+          "summary": "Customer story on plugins that let Clay users research deals and turn data into sales plays. Useful example of an AI integration clients can picture.",
           "thumbnail": null
         },
         {
-          "title": "Claude Code 2.1.331 supports Code Mode on Bedrock, Google Cloud and Foundry",
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.331",
-          "source": "Claude Code releases",
-          "published": "2026-11-23T21:34:41+00:00",
-          "summary": "Terminal sessions on Amazon Bedrock, Google Cloud and Microsoft Foundry now get Code Mode. Relevant for clients who must run Claude through their own cloud.",
+          "title": "Richpanel automates half of customer support in 30 days with GPT-6",
+          "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
+          "source": "OpenAI",
+          "published": "2026-11-23T08:00:00+00:00",
+          "summary": "A customer story where AI support agents get tools and procedures to handle conversations. A concrete example of support automation to quote, with vendor-reported numbers.",
           "thumbnail": null
         },
         {
-          "title": "Claude Code 2.1.330 adds easel, a built-in mod that draws charts",
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.330",
-          "source": "Claude Code releases",
-          "published": "2026-11-20T22:32:56+00:00",
-          "summary": "Claude Code can now draw charts on request and under MCP metrics results, on Pro, Max and some Team plans on macOS and Linux.",
+          "title": "Intentful uses dots to research websites and build proposals",
+          "url": "https://openai.com/business/customer-stories/intentful-dots",
+          "source": "OpenAI",
+          "published": "2026-11-24T00:00:00+00:00",
+          "summary": "A customer story about an AI assistant that researches sites, builds proposals and flags messages unprompted. Shows the always-on assistant idea in a small business.",
           "thumbnail": null
         },
         {
-          "title": "Google Search can use Wallet, Drive and Gemini data in AI Mode",
-          "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-          "source": "Google",
-          "published": "2026-11-23T17:00:00+00:00",
-          "summary": "Users can opt in to connect Google Wallet, Drive and the Gemini app so Search answers are more personal. Clients may ask about privacy.",
+          "title": "OpenAI session covers connected AI for in-house legal teams",
+          "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
+          "source": "OpenAI",
+          "published": "2026-11-23T08:00:00+00:00",
+          "summary": "A talk on connecting business context, building reusable workflows and getting more from outside counsel. Worth sharing with legal clients; no setup.",
           "thumbnail": null
         }
       ]
@@ -97,59 +105,43 @@
       "title": "Tools and skills you can use",
       "items": [
         {
-          "title": "Firecrawl searches and scrapes web data through one API for agents",
-          "url": "https://github.com/firecrawl/firecrawl",
+          "title": "Diagram-design adds 52 editorial diagram types to Claude Code",
+          "url": "https://github.com/cathrynlavery/diagram-design",
           "source": "GitHub trending",
-          "published": "2026-11-27T07:00:02.354588+00:00",
-          "summary": "Gives an AI agent search, scraping and access to 550+ data providers. Needs an API key and some setup, so ask an engineer.",
+          "published": "2026-11-30T07:00:01.812730+00:00",
+          "summary": "A skill that produces clean HTML and SVG diagrams instead of Mermaid output. Handy for client slides and process maps; install in Claude Code to try.",
           "thumbnail": null
         },
         {
-          "title": "AFFiNE is an open-source Notion and Miro alternative",
-          "url": "https://github.com/toeverything/AFFiNE",
+          "title": "Last30days researches a topic across Reddit, X, YouTube and the web",
+          "url": "https://github.com/mvanhorn/last30days-skill",
           "source": "GitHub trending",
-          "published": "2026-11-27T07:00:02.354588+00:00",
-          "summary": "A privacy-first knowledge base combining planning, notes and whiteboards. Worth a look if clients want a self-hosted option. Some setup needed to self-host.",
+          "published": "2026-11-30T07:00:01.812730+00:00",
+          "summary": "An agent skill that gathers recent discussion on any topic and writes a grounded summary. Quick prep for client briefings; needs an agent such as Claude Code.",
           "thumbnail": null
         },
         {
-          "title": "Twenty offers an open-source, AI-ready alternative to Salesforce",
-          "url": "https://github.com/twentyhq/twenty",
+          "title": "Microsoft's markitdown converts office documents to Markdown",
+          "url": "https://github.com/microsoft/markitdown",
           "source": "GitHub trending",
-          "published": "2026-11-27T07:00:02.354588+00:00",
-          "summary": "A CRM built with AI in mind. Useful to see what an open Salesforce alternative looks like; self-hosting needs an engineer.",
+          "published": "2026-11-30T07:00:01.812730+00:00",
+          "summary": "Turns office documents into Markdown text that AI tools handle well. It is a Python tool, so expect a little technical setup.",
           "thumbnail": null
         },
         {
-          "title": "AutoClip cuts long podcasts and interviews into short videos locally",
-          "url": "https://github.com/zhouxiaoka/autoclip",
+          "title": "Academic research skills guide Claude Code from research to final draft",
+          "url": "https://github.com/Imbad0202/academic-research-skills",
           "source": "GitHub trending",
-          "published": "2026-11-27T07:00:02.354588+00:00",
-          "summary": "Open-source desktop tool that generates clips, subtitles, covers and post copy from long videos. Handy for client content teams; runs on your own machine.",
+          "published": "2026-11-30T07:00:01.812730+00:00",
+          "summary": "A skill set covering research, writing, review and revision of long documents. Could suit report writing; assumes some comfort with Claude Code.",
           "thumbnail": null
         },
         {
-          "title": "Edgeever is a free AI-native note app with a web clipper and MCP",
-          "url": "https://github.com/tianma-if/edgeever",
+          "title": "Wshobson's agents repo bundles Claude Code plugins, skills and commands",
+          "url": "https://github.com/wshobson/agents",
           "source": "GitHub trending",
-          "published": "2026-11-27T07:00:02.354588+00:00",
-          "summary": "An Evernote and Obsidian alternative with MCP support so AI assistants can use your notes. Free to host on Cloudflare or Docker.",
-          "thumbnail": null
-        },
-        {
-          "title": "Google's Stitch skills add design tasks to Claude Code and other agents",
-          "url": "https://github.com/google-labs-code/stitch-skills",
-          "source": "GitHub trending",
-          "published": "2026-11-27T07:00:02.354588+00:00",
-          "summary": "A library of agent skills for Google's Stitch design MCP server, working with Claude Code, Gemini CLI and Cursor. Needs the Stitch server set up.",
-          "thumbnail": null
-        },
-        {
-          "title": "Superpowers adds a structured skills workflow to coding agents",
-          "url": "https://github.com/obra/superpowers",
-          "source": "GitHub trending",
-          "published": "2026-11-27T07:00:02.354588+00:00",
-          "summary": "A skills framework and working method for coding agents that is trending today. Install in Claude Code to try; best suited to technical users.",
+          "published": "2026-11-30T07:00:01.812730+00:00",
+          "summary": "A large library of ready-made agents and skills written in Markdown, adapted to Cursor and Copilot too. Browse for ideas; installing suits technical users.",
           "thumbnail": null
         }
       ]
@@ -159,19 +151,11 @@
       "title": "Worth reading",
       "items": [
         {
-          "title": "Google will make AI agents use its MCP servers, but Gmail can't send",
-          "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
+          "title": "Claude helped a hobbyist find a dwarf planet candidate",
+          "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
           "source": "Hacker News",
-          "published": "2026-11-26T09:44:23+00:00",
-          "summary": "A write-up on Google Workspace's MCP servers and their gaps, with 267 comments on Hacker News. Useful before promising clients an email agent.",
-          "thumbnail": null
-        },
-        {
-          "title": "AI made self-hosting fun again, one developer writes",
-          "url": "https://janlukas.blog/posts/ai-self-hosting",
-          "source": "Hacker News",
-          "published": "2026-11-26T21:47:45+00:00",
-          "summary": "A blogger's account of using AI to run their own services, which drew 545 points and 280 comments. Shows the do-it-yourself side of AI use.",
+          "published": "2026-11-29T23:39:37+00:00",
+          "summary": "A first-person account of working with Claude on a real discovery, with 291 points and 122 comments on Hacker News. Shows what hands-on use looks like.",
           "thumbnail": null
         }
       ]
