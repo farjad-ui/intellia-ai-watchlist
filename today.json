@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-01T07:00:02.125532+00:00",
-  "previous_generated": "2026-11-30T07:00:01.812730+00:00",
-  "standfirst": "This issue covers two Claude Code releases, short explainers on agents, connectors and computer use, and a few tools you can try this week.",
+  "generated": "2026-12-02T07:00:02.238354+00:00",
+  "previous_generated": "2026-12-01T07:00:02.125532+00:00",
+  "standfirst": "This issue covers Codex gaining a browser and desktop, a new Claude Code release, and a handful of research and document tools you can try this week.",
   "digest": [
-    "Claude Code shipped two versions since the last issue. 2.1.332 adds skills from MCP servers in beta, and 2.1.333 makes local code reviews follow a REVIEW.md file in the repository. Both are for people who already use Claude Code, but they show skills and connectors moving closer together.",
-    "The watch section is mostly short explainers on ideas clients keep asking about: personal agents, computer use, connectors and skills, and the context sandwich prompting method. Each takes a minute or two, so they work as quick primers before a client call. Google also added a setting to keep Search history out of AI training, which is worth knowing when privacy comes up.",
-    "On the tools side, Firecrawl, Google's Stitch skills and a few note and CRM apps are the easiest to try without an engineer. Customer stories from Netomi and Smart Biz iT give two more examples of AI assistants in daily business use, with numbers and claims coming from the vendors."
+    "OpenAI's Codex Cloud can now use a browser and a desktop to build and test features or reproduce bugs, and OpenAI also showed new ChatGPT features in its latest Codex episode. Claude Code shipped 2.1.334, and Anthropic updated its claude-api skill for the latest Claude models. Amazon also released Ergo, an open-weights model it describes as fast and cheap.",
+    "For a consultant, the Codex update is the one to mention to clients who ask whether AI agents can test their own work. The Claude Code release is small and mostly for people who already use it. Amazon's model matters mainly for clients who want to run a model on their own infrastructure.",
+    "The watch section leans practical: short clips on building apps and video work with Claude, a beginner guide to Finances in ChatGPT, and a prompt recipe for keeping work moving while you are away. On the tools side, last30days, diagram-design and Microsoft's markitdown are the easiest to try without an engineer."
   ],
   "sections": [
     {
@@ -13,60 +13,68 @@
       "title": "Watch",
       "items": [
         {
-          "title": "Context sandwich: a prompting trick for better AI answers",
-          "url": "https://www.youtube.com/shorts/XOcV6B2aikM",
-          "source": "The AI Advantage",
-          "published": "2026-11-30T11:14:02+00:00",
-          "summary": "A short clip from The AI Advantage on the context sandwich method for clearer prompts. Takes a minute to watch and nothing to set up.",
-          "thumbnail": "https://i.ytimg.com/vi/XOcV6B2aikM/mqdefault.jpg"
-        },
-        {
-          "title": "The AI Advantage explains personal agents that work on your behalf",
-          "url": "https://www.youtube.com/shorts/OpOfE6ZOwVY",
-          "source": "The AI Advantage",
-          "published": "2026-11-30T11:07:41+00:00",
-          "summary": "A short explainer on personal AI agents that act for you. Useful vocabulary for client conversations; just a few minutes to watch, no setup.",
-          "thumbnail": "https://i.ytimg.com/vi/OpOfE6ZOwVY/mqdefault.jpg"
-        },
-        {
-          "title": "Computer use: The AI Advantage explains AI operating your computer",
-          "url": "https://www.youtube.com/shorts/eCWw1MYnfko",
-          "source": "The AI Advantage",
-          "published": "2026-11-30T11:03:38+00:00",
-          "summary": "A short clip on AI tools that click and type on your computer for you. Worth knowing before clients ask; nothing to set up.",
-          "thumbnail": "https://i.ytimg.com/vi/eCWw1MYnfko/mqdefault.jpg"
-        },
-        {
-          "title": "Connectors and skills explained in a short AI Advantage clip",
-          "url": "https://www.youtube.com/shorts/1zlDi68jnsY",
-          "source": "The AI Advantage",
-          "published": "2026-11-30T10:57:13+00:00",
-          "summary": "A quick look at connectors and skills, the add-ons that link an AI assistant to your tools. Worth a minute before your next client demo.",
-          "thumbnail": "https://i.ytimg.com/vi/1zlDi68jnsY/mqdefault.jpg"
-        },
-        {
-          "title": "OpenAI shows the Codex SVG and 3D Design plugin in action",
-          "url": "https://www.youtube.com/watch?v=1u0hTd86_HU",
+          "title": "Codex Cloud can now use a browser and desktop",
+          "url": "https://www.youtube.com/watch?v=LmvFi7__9fc",
           "source": "OpenAI",
-          "published": "2026-11-24T21:32:42+00:00",
-          "summary": "A beginner turns a reference image into an editable graphic or 3D model, then requests changes in plain language. Enable it in Codex to try.",
-          "thumbnail": "https://i.ytimg.com/vi/1u0hTd86_HU/mqdefault.jpg"
+          "published": "2026-12-01T21:29:07+00:00",
+          "summary": "Codex can test features and reproduce bugs in a browser and desktop, with a private preview link. Shows where coding agents are heading.",
+          "thumbnail": "https://i.ytimg.com/vi/LmvFi7__9fc/mqdefault.jpg"
         },
         {
-          "title": "ChatGPT checks your calendar and drafts a note when plans change",
-          "url": "https://www.youtube.com/watch?v=DLV3XRdJAog",
+          "title": "Cooking with Codex episode 2 covers GIFs and the Decisions API",
+          "url": "https://www.youtube.com/watch?v=JlOGuapN_5k",
           "source": "OpenAI",
-          "published": "2026-11-24T17:13:55+00:00",
-          "summary": "With a calendar connected, ChatGPT finds another time and drafts a message to tell people. Needs the calendar connector switched on.",
-          "thumbnail": "https://i.ytimg.com/vi/DLV3XRdJAog/mqdefault.jpg"
+          "published": "2026-12-01T19:24:18+00:00",
+          "summary": "A tour of new OpenAI features, including GIFs in ChatGPT Images 2.6 and text and image classification. Fun format, mostly for the curious.",
+          "thumbnail": "https://i.ytimg.com/vi/JlOGuapN_5k/mqdefault.jpg"
         },
         {
-          "title": "Matthew Berman tests NVIDIA RTX Spark on a Surface laptop",
-          "url": "https://www.youtube.com/shorts/Q4IuK8u0KBg",
-          "source": "Matthew Berman",
-          "published": "2026-11-30T17:36:26+00:00",
-          "summary": "Hands-on test of a laptop that runs a local AI model offline, with shared memory for larger models. Interesting for clients with data-privacy limits.",
-          "thumbnail": "https://i.ytimg.com/vi/Q4IuK8u0KBg/mqdefault.jpg"
+          "title": "The AI Advantage shows Claude turned into a desktop app in one click",
+          "url": "https://www.youtube.com/shorts/LgGDKOJ38NU",
+          "source": "The AI Advantage",
+          "published": "2026-12-01T12:53:26+00:00",
+          "summary": "A short clip on going from a Claude chat to a desktop app quickly. Under a minute to watch, and handy for showing clients what is possible.",
+          "thumbnail": "https://i.ytimg.com/vi/LgGDKOJ38NU/mqdefault.jpg"
+        },
+        {
+          "title": "The AI Advantage shows how to build your own apps with AI",
+          "url": "https://www.youtube.com/shorts/Hy7Dy5mfhnc",
+          "source": "The AI Advantage",
+          "published": "2026-12-01T12:50:24+00:00",
+          "summary": "A short clip on making small apps by prompting an AI assistant. Worth a minute to see how low the bar has become; nothing to set up.",
+          "thumbnail": "https://i.ytimg.com/vi/Hy7Dy5mfhnc/mqdefault.jpg"
+        },
+        {
+          "title": "Claude used for video production in a short AI Advantage clip",
+          "url": "https://www.youtube.com/shorts/kXy4VO64IgU",
+          "source": "The AI Advantage",
+          "published": "2026-12-01T12:46:43+00:00",
+          "summary": "A quick look at how Claude is being used in video work. A useful example for clients with marketing or content teams.",
+          "thumbnail": "https://i.ytimg.com/vi/kXy4VO64IgU/mqdefault.jpg"
+        },
+        {
+          "title": "Finances in ChatGPT: a beginner's guide to budgets and subscriptions",
+          "url": "https://www.youtube.com/watch?v=hwKct_1ilEQ",
+          "source": "OpenAI",
+          "published": "2026-11-25T14:00:28+00:00",
+          "summary": "Walks through connecting a bank account, reviewing recurring subscriptions and building a budget. A consumer feature, but your clients' staff may already be using it.",
+          "thumbnail": "https://i.ytimg.com/vi/hwKct_1ilEQ/mqdefault.jpg"
+        },
+        {
+          "title": "OpenAI shows how a dot keeps work moving while you are away",
+          "url": "https://www.youtube.com/watch?v=A4UNP-axGHU",
+          "source": "OpenAI",
+          "published": "2026-11-25T18:21:11+00:00",
+          "summary": "A user shares prompts that have an assistant watch projects and flag what needs approval. The prompts are included to copy and adapt.",
+          "thumbnail": "https://i.ytimg.com/vi/A4UNP-axGHU/mqdefault.jpg"
+        },
+        {
+          "title": "The AI Advantage lists five AI updates that changed his work",
+          "url": "https://www.youtube.com/watch?v=ctv66dKRWnU",
+          "source": "The AI Advantage",
+          "published": "2026-11-27T13:50:03+00:00",
+          "summary": "Covers the context sandwich prompting method and how the channel makes its animations, among five workflow changes. A longer watch with ideas you can copy.",
+          "thumbnail": "https://i.ytimg.com/vi/ctv66dKRWnU/mqdefault.jpg"
         }
       ]
     },
@@ -75,51 +83,35 @@
       "title": "New models and tools",
       "items": [
         {
-          "title": "Claude Code 2.1.333 adds REVIEW.md support to /code-review",
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
+          "title": "Claude Code 2.1.334 adds a model search box and auto-compact setting",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
           "source": "Claude Code releases",
-          "published": "2026-11-30T22:30:49+00:00",
-          "summary": "Local code reviews now follow a REVIEW.md in the repository, and Claude can stop one running agent while others continue. Mainly for technical users.",
+          "published": "2026-12-01T22:12:28+00:00",
+          "summary": "The /model list gets a search box once it passes 25 models, and /config shows the auto-compact window. Small changes, mainly for regular users.",
           "thumbnail": null
         },
         {
-          "title": "Claude Code 2.1.332 adds skills from MCP servers in beta",
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332",
-          "source": "Claude Code releases",
-          "published": "2026-11-25T01:32:14+00:00",
-          "summary": "Skills offered by connected MCP servers now appear in the slash menu as server:skill. A new hook can also block a skill's inline shell commands.",
+          "title": "Anthropic's claude-api skill now covers Claude Fable 5.2",
+          "url": "https://github.com/anthropics/skills/commit/6e83444ffacecd38b93d1be8381967de84a427f6",
+          "source": "Anthropic skills repo",
+          "published": "2026-12-01T23:11:23+00:00",
+          "summary": "The skill is updated for Fable 5.2, Mythos 5.2 and the newest API version, so agents build against current models. Mainly useful for technical teammates.",
           "thumbnail": null
         },
         {
-          "title": "Google Antigravity lead explains how agents and Gemini 4 change software work",
-          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-          "source": "Google",
-          "published": "2026-11-30T17:00:00+00:00",
-          "summary": "Varun Mohan describes how autonomous agents and Gemini 4 are changing everyday engineering. A useful view of where Google's coding tools are heading; reading only.",
+          "title": "Amazon Ergo is a fast, low-cost open-weights model",
+          "url": "https://www.aboutamazon.com/amazon-ergo",
+          "source": "Hacker News",
+          "published": "2026-12-01T17:52:30+00:00",
+          "summary": "Amazon's own pitch for an open-weights model aimed at speed and cost. Clients who want to host a model themselves may ask about it; reading only.",
           "thumbnail": null
         },
         {
-          "title": "Google lets you opt out of AI training on Search history",
-          "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-          "source": "Google",
-          "published": "2026-11-30T15:00:00+00:00",
-          "summary": "A new control keeps your Search, Maps and Shopping history while excluding it from model training. Good for client privacy questions; one setting to change.",
-          "thumbnail": null
-        },
-        {
-          "title": "Netomi builds an agentic web studio for enterprises on OpenAI",
-          "url": "https://openai.com/business/customer-stories/netomi-2026",
+          "title": "OpenAI and AWS expand their partnership at re:Invent",
+          "url": "https://openai.com/index/openai-aws-reinvent-2026",
           "source": "OpenAI",
-          "published": "2026-11-30T08:00:00+00:00",
-          "summary": "A customer story about shaping a brand's digital experience for each visitor with OpenAI models. Another example of enterprise use, told by the vendor.",
-          "thumbnail": null
-        },
-        {
-          "title": "Smart Biz iT uses a dot to coordinate a small team",
-          "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-          "source": "OpenAI",
-          "published": "2026-11-30T00:00:00+00:00",
-          "summary": "A founder's dot coordinates tasks and follow-ups and catches issues while the team builds SecuriNav. A small-team example.",
+          "published": "2026-12-01T16:30:00+00:00",
+          "summary": "The two companies say they will help enterprises strengthen cyber defenses and bring AI into production. Relevant for clients who run on AWS.",
           "thumbnail": null
         }
       ]
@@ -129,59 +121,35 @@
       "title": "Tools and skills you can use",
       "items": [
         {
-          "title": "Firecrawl connects AI agents to the web",
-          "url": "https://github.com/firecrawl/firecrawl",
+          "title": "last30days researches a topic across Reddit, X, YouTube and the web",
+          "url": "https://github.com/mvanhorn/last30days-skill",
           "source": "GitHub trending",
-          "published": "2026-12-01T07:00:02.125532+00:00",
-          "summary": "Gives agents a way to read web pages and other sources. Handy for research tasks, though setup suits someone comfortable with developer tools.",
+          "published": "2026-12-02T07:00:02.238354+00:00",
+          "summary": "An agent skill that gathers recent discussion on any subject and writes a grounded summary. Handy for client prep; install it in Claude Code.",
           "thumbnail": null
         },
         {
-          "title": "Google's Stitch skills give coding agents design abilities",
-          "url": "https://github.com/google-labs-code/stitch-skills",
+          "title": "diagram-design makes clean HTML and SVG diagrams from Claude Code",
+          "url": "https://github.com/cathrynlavery/diagram-design",
           "source": "GitHub trending",
-          "published": "2026-12-01T07:00:02.125532+00:00",
-          "summary": "A library of skills that work with the Stitch MCP server and agents such as Claude Code. Try it for interface mockups; needs some setup.",
+          "published": "2026-12-02T07:00:02.238354+00:00",
+          "summary": "A skill with 54 diagram types that produces self-contained pages instead of default Mermaid output. Useful for slides and proposals.",
           "thumbnail": null
         },
         {
-          "title": "AFFiNE is an open-source knowledge base and Notion alternative",
-          "url": "https://github.com/toeverything/AFFiNE",
+          "title": "Microsoft's markitdown converts office files and PDFs to Markdown",
+          "url": "https://github.com/microsoft/markitdown",
           "source": "GitHub trending",
-          "published": "2026-12-01T07:00:02.125532+00:00",
-          "summary": "Planning, notes and whiteboards in one privacy-first app you can customise. Worth a look if a client wants an alternative to Notion.",
+          "published": "2026-12-02T07:00:02.238354+00:00",
+          "summary": "Turns Word, Excel, PowerPoint and PDF files into text an AI can read. Useful before feeding client documents to a model; needs a command line.",
           "thumbnail": null
         },
         {
-          "title": "Edgeever is a free AI-native note app with MCP support",
-          "url": "https://github.com/tianma-if/edgeever",
+          "title": "Academic research skills guide Claude Code from research to final draft",
+          "url": "https://github.com/Imbad0202/academic-research-skills",
           "source": "GitHub trending",
-          "published": "2026-12-01T07:00:02.125532+00:00",
-          "summary": "A note-taking app with sync, web clipper and MCP so AI tools can read your notes. Free to host on Cloudflare or Docker.",
-          "thumbnail": null
-        },
-        {
-          "title": "AutoClip cuts long videos into short clips with captions",
-          "url": "https://github.com/zhouxiaoka/autoclip",
-          "source": "GitHub trending",
-          "published": "2026-12-01T07:00:02.125532+00:00",
-          "summary": "An open-source desktop tool that turns podcasts and interviews into short videos with subtitles and publish text. No subscription; runs locally.",
-          "thumbnail": null
-        },
-        {
-          "title": "Twenty is an open-source CRM built for AI",
-          "url": "https://github.com/twentyhq/twenty",
-          "source": "GitHub trending",
-          "published": "2026-12-01T07:00:02.125532+00:00",
-          "summary": "Positioned as an open alternative to Salesforce. Useful to show clients exploring CRM options; hosting it yourself needs technical help.",
-          "thumbnail": null
-        },
-        {
-          "title": "Superpowers is a skills framework for Claude Code and other agents",
-          "url": "https://github.com/obra/superpowers",
-          "source": "GitHub trending",
-          "published": "2026-12-01T07:00:02.125532+00:00",
-          "summary": "A set of skills that structures how an agent plans and builds software. Good to understand what skills can do; install in Claude Code to try.",
+          "published": "2026-12-02T07:00:02.238354+00:00",
+          "summary": "A skill set that walks through research, writing, review and revision. Worth testing on long reports; install in Claude Code.",
           "thumbnail": null
         }
       ]
@@ -191,27 +159,27 @@
       "title": "Worth reading",
       "items": [
         {
-          "title": "A visual guide to agent harnesses",
-          "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+          "title": "Simon Willison argues code-driven illustrations beat image-model output",
+          "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
           "source": "Hacker News",
-          "published": "2026-11-30T16:45:17+00:00",
-          "summary": "An illustrated walkthrough of agent harnesses, the layer around a model that runs tools and loops. Good background for agent talk with clients.",
+          "published": "2026-12-02T01:56:11+00:00",
+          "summary": "Making diagrams by having AI write code can give more useful, editable results than generated images. Practical for anyone producing client visuals.",
           "thumbnail": null
         },
         {
-          "title": "DoorDash cut LLM search costs by 98% without losing accuracy",
-          "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+          "title": "Addy Osmani on cognitive surrender when working with AI",
+          "url": "https://addyosmani.com/blog/cognitive-surrender/",
           "source": "Hacker News",
-          "published": "2026-11-30T18:11:45+00:00",
-          "summary": "A company engineering post on making AI-powered search far cheaper. Useful for clients worried about running costs; the numbers are the company's own.",
+          "published": "2026-12-02T03:58:22+00:00",
+          "summary": "An engineering leader's essay on handing too much thinking to AI tools. Worth a read before advising clients on how teams should use them.",
           "thumbnail": null
         },
         {
-          "title": "Claude Mythos 5.2 is now available in AWS GovCloud for cyberdefenders",
-          "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+          "title": "Claude's 5-minute prompt cache versus GPT's 30-minute cache",
+          "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
           "source": "Hacker News",
-          "published": "2026-11-30T15:52:05+00:00",
-          "summary": "Anthropic says US public sector cyberdefenders can use Mythos in GovCloud to find vulnerabilities. Relevant for government clients; a short announcement.",
+          "published": "2026-12-01T16:27:59+00:00",
+          "summary": "Compares how long each provider keeps a prompt cached and what pauses cost you. Useful when a client asks why API bills vary.",
           "thumbnail": null
         }
       ]
