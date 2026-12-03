@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-02T07:00:02.238354+00:00",
-  "previous_generated": "2026-12-01T07:00:02.125532+00:00",
-  "standfirst": "This issue covers Codex gaining a browser and desktop, a new Claude Code release, and a handful of research and document tools you can try this week.",
+  "generated": "2026-12-03T07:00:04.198451+00:00",
+  "previous_generated": "2026-12-02T07:00:02.238354+00:00",
+  "standfirst": "This issue covers ChatGPT dots reaching Plus users worldwide, a Salesforce link-up, and a set of skills and apps you can try without an engineer.",
   "digest": [
-    "OpenAI's Codex Cloud can now use a browser and a desktop to build and test features or reproduce bugs, and OpenAI also showed new ChatGPT features in its latest Codex episode. Claude Code shipped 2.1.334, and Anthropic updated its claude-api skill for the latest Claude models. Amazon also released Ergo, an open-weights model it describes as fast and cheap.",
-    "For a consultant, the Codex update is the one to mention to clients who ask whether AI agents can test their own work. The Claude Code release is small and mostly for people who already use it. Amazon's model matters mainly for clients who want to run a model on their own infrastructure.",
-    "The watch section leans practical: short clips on building apps and video work with Claude, a beginner guide to Finances in ChatGPT, and a prompt recipe for keeping work moving while you are away. On the tools side, last30days, diagram-design and Microsoft's markitdown are the easiest to try without an engineer."
+    "OpenAI made dots, its proactive assistant in ChatGPT, available to Plus users worldwide, including the EU and UK, and updated the mobile app. It also expanded its Salesforce partnership so sales and revenue workflows can run inside ChatGPT and dots. Claude Code shipped 2.1.335, and Google added a control to opt out of AI training while keeping Search, Maps and Shopping history.",
+    "For a consultant, the dots rollout is the item to know about. Staff at client companies can now switch it on themselves, so expect questions about what it can see and which apps it connects to. The Salesforce news matters for any client with a sales team. The Google setting is a quick answer for clients worried about their data.",
+    "In the watch section, several short customer clips show dots and Codex doing real work: catching paperwork errors, planning a cloud migration, qualifying sales leads. On the tools side, AutoClip and edgeever are standalone apps, while superpowers and the Stitch skills need Claude Code."
   ],
   "sections": [
     {
@@ -13,68 +13,60 @@
       "title": "Watch",
       "items": [
         {
-          "title": "Codex Cloud can now use a browser and desktop",
-          "url": "https://www.youtube.com/watch?v=LmvFi7__9fc",
+          "title": "Dots are now available to Plus users worldwide",
+          "url": "https://www.youtube.com/watch?v=p-44TsNnK6A",
           "source": "OpenAI",
-          "published": "2026-12-01T21:29:07+00:00",
-          "summary": "Codex can test features and reproduce bugs in a browser and desktop, with a private preview link. Shows where coding agents are heading.",
-          "thumbnail": "https://i.ytimg.com/vi/LmvFi7__9fc/mqdefault.jpg"
+          "published": "2026-12-02T14:54:43+00:00",
+          "summary": "The rollout now covers Plus, Pro, Business and Enterprise, including the EU and UK, plus a mobile app update. Nothing to set up; just watch.",
+          "thumbnail": "https://i.ytimg.com/vi/p-44TsNnK6A/mqdefault.jpg"
         },
         {
-          "title": "Cooking with Codex episode 2 covers GIFs and the Decisions API",
-          "url": "https://www.youtube.com/watch?v=JlOGuapN_5k",
+          "title": "Clay builds sales research agents with Codex and ChatGPT",
+          "url": "https://www.youtube.com/watch?v=gNIYsfPpNNA",
           "source": "OpenAI",
-          "published": "2026-12-01T19:24:18+00:00",
-          "summary": "A tour of new OpenAI features, including GIFs in ChatGPT Images 2.6 and text and image classification. Fun format, mostly for the curious.",
-          "thumbnail": "https://i.ytimg.com/vi/JlOGuapN_5k/mqdefault.jpg"
+          "published": "2026-12-02T18:10:30+00:00",
+          "summary": "Clay's head of AI explains how agents research accounts and qualify leads, and which models handle which tasks. A good example for sales-focused clients.",
+          "thumbnail": "https://i.ytimg.com/vi/gNIYsfPpNNA/mqdefault.jpg"
         },
         {
-          "title": "The AI Advantage shows Claude turned into a desktop app in one click",
-          "url": "https://www.youtube.com/shorts/LgGDKOJ38NU",
-          "source": "The AI Advantage",
-          "published": "2026-12-01T12:53:26+00:00",
-          "summary": "A short clip on going from a Claude chat to a desktop app quickly. Under a minute to watch, and handy for showing clients what is possible.",
-          "thumbnail": "https://i.ytimg.com/vi/LgGDKOJ38NU/mqdefault.jpg"
-        },
-        {
-          "title": "The AI Advantage shows how to build your own apps with AI",
-          "url": "https://www.youtube.com/shorts/Hy7Dy5mfhnc",
-          "source": "The AI Advantage",
-          "published": "2026-12-01T12:50:24+00:00",
-          "summary": "A short clip on making small apps by prompting an AI assistant. Worth a minute to see how low the bar has become; nothing to set up.",
-          "thumbnail": "https://i.ytimg.com/vi/Hy7Dy5mfhnc/mqdefault.jpg"
-        },
-        {
-          "title": "Claude used for video production in a short AI Advantage clip",
-          "url": "https://www.youtube.com/shorts/kXy4VO64IgU",
-          "source": "The AI Advantage",
-          "published": "2026-12-01T12:46:43+00:00",
-          "summary": "A quick look at how Claude is being used in video work. A useful example for clients with marketing or content teams.",
-          "thumbnail": "https://i.ytimg.com/vi/kXy4VO64IgU/mqdefault.jpg"
-        },
-        {
-          "title": "Finances in ChatGPT: a beginner's guide to budgets and subscriptions",
-          "url": "https://www.youtube.com/watch?v=hwKct_1ilEQ",
+          "title": "James uses a dot to catch permit paperwork errors",
+          "url": "https://www.youtube.com/watch?v=qPBaUNYN1JI",
           "source": "OpenAI",
-          "published": "2026-11-25T14:00:28+00:00",
-          "summary": "Walks through connecting a bank account, reviewing recurring subscriptions and building a budget. A consumer feature, but your clients' staff may already be using it.",
-          "thumbnail": "https://i.ytimg.com/vi/hwKct_1ilEQ/mqdefault.jpg"
+          "published": "2026-12-02T20:17:05+00:00",
+          "summary": "A construction owner explains how his dot checks documents before they delay permits. Short, and close to the document review work clients ask about.",
+          "thumbnail": "https://i.ytimg.com/vi/qPBaUNYN1JI/mqdefault.jpg"
         },
         {
-          "title": "OpenAI shows how a dot keeps work moving while you are away",
-          "url": "https://www.youtube.com/watch?v=A4UNP-axGHU",
+          "title": "Keith uses a dot to turn server photos into a migration plan",
+          "url": "https://www.youtube.com/watch?v=iy0dhn8XQgA",
           "source": "OpenAI",
-          "published": "2026-11-25T18:21:11+00:00",
-          "summary": "A user shares prompts that have an assistant watch projects and flag what needs approval. The prompts are included to copy and adapt.",
-          "thumbnail": "https://i.ytimg.com/vi/A4UNP-axGHU/mqdefault.jpg"
+          "published": "2026-12-02T20:17:03+00:00",
+          "summary": "An IT consultant shows a dot reading photos of aging servers and drafting a cloud migration plan. Relevant to anyone who sells similar advice.",
+          "thumbnail": "https://i.ytimg.com/vi/iy0dhn8XQgA/mqdefault.jpg"
         },
         {
-          "title": "The AI Advantage lists five AI updates that changed his work",
-          "url": "https://www.youtube.com/watch?v=ctv66dKRWnU",
+          "title": "Ty Cole turns rough ideas into slides with ChatGPT",
+          "url": "https://www.youtube.com/shorts/sRJADuPyIC0",
+          "source": "OpenAI",
+          "published": "2026-12-02T19:04:01+00:00",
+          "summary": "A creator shows how he organises scattered thoughts into clear slides. Under a minute, and you can copy the approach today.",
+          "thumbnail": "https://i.ytimg.com/vi/sRJADuPyIC0/mqdefault.jpg"
+        },
+        {
+          "title": "OpenAI's Chad Nelson prototypes ideas with Codex before pitching",
+          "url": "https://www.youtube.com/watch?v=NXDwvNO4_HI",
+          "source": "OpenAI",
+          "published": "2026-12-02T20:42:54+00:00",
+          "summary": "A creative specialist describes showing working prototypes instead of slides and how playing with Codex sparks new ideas. Useful for how you pitch to clients.",
+          "thumbnail": "https://i.ytimg.com/vi/NXDwvNO4_HI/mqdefault.jpg"
+        },
+        {
+          "title": "The AI Advantage explains connectors and skills in under a minute",
+          "url": "https://www.youtube.com/shorts/1zlDi68jnsY",
           "source": "The AI Advantage",
-          "published": "2026-11-27T13:50:03+00:00",
-          "summary": "Covers the context sandwich prompting method and how the channel makes its animations, among five workflow changes. A longer watch with ideas you can copy.",
-          "thumbnail": "https://i.ytimg.com/vi/ctv66dKRWnU/mqdefault.jpg"
+          "published": "2026-11-30T10:57:13+00:00",
+          "summary": "A quick primer on what connectors and skills add to an AI assistant. A fast way to explain the idea to a client.",
+          "thumbnail": "https://i.ytimg.com/vi/1zlDi68jnsY/mqdefault.jpg"
         }
       ]
     },
@@ -83,35 +75,35 @@
       "title": "New models and tools",
       "items": [
         {
-          "title": "Claude Code 2.1.334 adds a model search box and auto-compact setting",
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
-          "source": "Claude Code releases",
-          "published": "2026-12-01T22:12:28+00:00",
-          "summary": "The /model list gets a search box once it passes 25 models, and /config shows the auto-compact window. Small changes, mainly for regular users.",
-          "thumbnail": null
-        },
-        {
-          "title": "Anthropic's claude-api skill now covers Claude Fable 5.2",
-          "url": "https://github.com/anthropics/skills/commit/6e83444ffacecd38b93d1be8381967de84a427f6",
-          "source": "Anthropic skills repo",
-          "published": "2026-12-01T23:11:23+00:00",
-          "summary": "The skill is updated for Fable 5.2, Mythos 5.2 and the newest API version, so agents build against current models. Mainly useful for technical teammates.",
-          "thumbnail": null
-        },
-        {
-          "title": "Amazon Ergo is a fast, low-cost open-weights model",
-          "url": "https://www.aboutamazon.com/amazon-ergo",
-          "source": "Hacker News",
-          "published": "2026-12-01T17:52:30+00:00",
-          "summary": "Amazon's own pitch for an open-weights model aimed at speed and cost. Clients who want to host a model themselves may ask about it; reading only.",
-          "thumbnail": null
-        },
-        {
-          "title": "OpenAI and AWS expand their partnership at re:Invent",
-          "url": "https://openai.com/index/openai-aws-reinvent-2026",
+          "title": "Dots arrive in ChatGPT Plus worldwide",
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
           "source": "OpenAI",
-          "published": "2026-12-01T16:30:00+00:00",
-          "summary": "The two companies say they will help enterprises strengthen cyber defenses and bring AI into production. Relevant for clients who run on AWS.",
+          "published": "2026-12-02T00:00:00+00:00",
+          "summary": "A proactive assistant that handles everyday tasks across your apps, now open to Plus subscribers. Clients' staff can turn it on without IT.",
+          "thumbnail": null
+        },
+        {
+          "title": "OpenAI and Salesforce bring sales workflows into ChatGPT and dots",
+          "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+          "source": "OpenAI",
+          "published": "2026-12-02T01:05:00+00:00",
+          "summary": "An updated plugin covers sales, marketing and revenue operations. Worth raising with any client already on Salesforce.",
+          "thumbnail": null
+        },
+        {
+          "title": "Claude Code 2.1.335 adds a web option for MCP servers",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
+          "source": "Claude Code releases",
+          "published": "2026-12-03T00:17:36+00:00",
+          "summary": "You can add a remote MCP server as a claude.ai connector from the terminal, plus tab completion for more commands. Mostly for regular users.",
+          "thumbnail": null
+        },
+        {
+          "title": "Google adds a control to opt out of AI training on search history",
+          "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+          "source": "Google",
+          "published": "2026-11-30T15:00:00+00:00",
+          "summary": "You can keep Search, Maps and Shopping history while stopping it being used to train models. A two-minute setting to check, and to mention to clients.",
           "thumbnail": null
         }
       ]
@@ -121,35 +113,51 @@
       "title": "Tools and skills you can use",
       "items": [
         {
-          "title": "last30days researches a topic across Reddit, X, YouTube and the web",
-          "url": "https://github.com/mvanhorn/last30days-skill",
+          "title": "AutoClip cuts long videos into short clips on your own computer",
+          "url": "https://github.com/zhouxiaoka/autoclip",
           "source": "GitHub trending",
-          "published": "2026-12-02T07:00:02.238354+00:00",
-          "summary": "An agent skill that gathers recent discussion on any subject and writes a grounded summary. Handy for client prep; install it in Claude Code.",
+          "published": "2026-12-03T07:00:04.198451+00:00",
+          "summary": "A free desktop app that turns podcasts and webinars into short clips with captions and posting text. Useful for marketing teams; install needs some patience.",
           "thumbnail": null
         },
         {
-          "title": "diagram-design makes clean HTML and SVG diagrams from Claude Code",
-          "url": "https://github.com/cathrynlavery/diagram-design",
+          "title": "edgeever is a free AI note-taking app with MCP support",
+          "url": "https://github.com/tianma-if/edgeever",
           "source": "GitHub trending",
-          "published": "2026-12-02T07:00:02.238354+00:00",
-          "summary": "A skill with 54 diagram types that produces self-contained pages instead of default Mermaid output. Useful for slides and proposals.",
+          "published": "2026-12-03T07:00:04.198451+00:00",
+          "summary": "An Evernote and Obsidian alternative with a web clipper, diagrams and an MCP connection for AI assistants. Setup on Cloudflare or Docker needs technical help.",
           "thumbnail": null
         },
         {
-          "title": "Microsoft's markitdown converts office files and PDFs to Markdown",
-          "url": "https://github.com/microsoft/markitdown",
+          "title": "Firecrawl gives AI agents a way to read the web",
+          "url": "https://github.com/firecrawl/firecrawl",
           "source": "GitHub trending",
-          "published": "2026-12-02T07:00:02.238354+00:00",
-          "summary": "Turns Word, Excel, PowerPoint and PDF files into text an AI can read. Useful before feeding client documents to a model; needs a command line.",
+          "published": "2026-12-03T07:00:04.198451+00:00",
+          "summary": "Turns web pages into clean text an assistant can use, handy for market and competitor research. Hosted version needs only an account.",
           "thumbnail": null
         },
         {
-          "title": "Academic research skills guide Claude Code from research to final draft",
-          "url": "https://github.com/Imbad0202/academic-research-skills",
+          "title": "Google's Stitch skills add interface design to Claude Code",
+          "url": "https://github.com/google-labs-code/stitch-skills",
           "source": "GitHub trending",
-          "published": "2026-12-02T07:00:02.238354+00:00",
-          "summary": "A skill set that walks through research, writing, review and revision. Worth testing on long reports; install in Claude Code.",
+          "published": "2026-12-03T07:00:04.198451+00:00",
+          "summary": "Skills that work with the Stitch MCP server to draft screens and layouts. Good for mock-ups in client workshops; needs Claude Code.",
+          "thumbnail": null
+        },
+        {
+          "title": "MOGA is a motion graphics studio that agents can drive",
+          "url": "https://github.com/punkpeye/awesome-mcp-servers/commit/2332860cb59a6b5915eee1363f12b357525492c6",
+          "source": "Awesome MCP servers list",
+          "published": "2026-12-02T21:34:30+00:00",
+          "summary": "A newly listed MCP server for making animated graphics from a prompt. Early and untested by us, so try it on a throwaway project first.",
+          "thumbnail": null
+        },
+        {
+          "title": "obra/superpowers adds a structured working method to Claude Code",
+          "url": "https://github.com/obra/superpowers",
+          "source": "GitHub trending",
+          "published": "2026-12-03T07:00:04.198451+00:00",
+          "summary": "A popular skills bundle that makes the assistant plan, test and review before finishing. Aimed at developers, but a useful model for prompting discipline.",
           "thumbnail": null
         }
       ]
@@ -159,27 +167,43 @@
       "title": "Worth reading",
       "items": [
         {
-          "title": "Simon Willison argues code-driven illustrations beat image-model output",
-          "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+          "title": "Steve Yegge says his AI coding factory finally runs smoothly",
+          "url": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
           "source": "Hacker News",
-          "published": "2026-12-02T01:56:11+00:00",
-          "summary": "Making diagrams by having AI write code can give more useful, editable results than generated images. Practical for anyone producing client visuals.",
+          "published": "2026-12-02T21:52:43+00:00",
+          "summary": "A year of trial and error with agent-based workflows, and what he changed to make them reliable. The 230 comments show how others cope.",
           "thumbnail": null
         },
         {
-          "title": "Addy Osmani on cognitive surrender when working with AI",
-          "url": "https://addyosmani.com/blog/cognitive-surrender/",
+          "title": "A freelance developer on how AI is ending his kind of work",
+          "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
           "source": "Hacker News",
-          "published": "2026-12-02T03:58:22+00:00",
-          "summary": "An engineering leader's essay on handing too much thinking to AI tools. Worth a read before advising clients on how teams should use them.",
+          "published": "2026-12-02T18:00:41+00:00",
+          "summary": "A personal account of how AI changed demand for freelance web work. Helpful for understanding what small-business clients now expect to pay for.",
           "thumbnail": null
         },
         {
-          "title": "Claude's 5-minute prompt cache versus GPT's 30-minute cache",
-          "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+          "title": "OpenAI research shows how businesses use frontier reasoning models",
+          "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+          "source": "OpenAI",
+          "published": "2026-12-02T20:00:00+00:00",
+          "summary": "Economic researchers look at growing business use and how it differs across roles. Handy data for client conversations about where adoption is heading.",
+          "thumbnail": null
+        },
+        {
+          "title": "Leave a Nest's CIO catches an outdated slide with his dot",
+          "url": "https://openai.com/business/customer-stories/leave-a-nest",
+          "source": "OpenAI",
+          "published": "2026-12-02T20:00:00+00:00",
+          "summary": "A short customer story on using a dot for last-minute checks and handling IT requests in Slack. Concrete and easy to retell.",
+          "thumbnail": null
+        },
+        {
+          "title": "Filippo Valsorda explains what the NSA post-quantum advisory means",
+          "url": "https://words.filippo.io/nsa-advisory/",
           "source": "Hacker News",
-          "published": "2026-12-01T16:27:59+00:00",
-          "summary": "Compares how long each provider keeps a prompt cached and what pauses cost you. Useful when a client asks why API bills vary.",
+          "published": "2026-12-02T19:24:41+00:00",
+          "summary": "A cryptographer's plain reading of the NSA's call to move to post-quantum encryption now. Clients with security teams are likely to ask.",
           "thumbnail": null
         }
       ]
