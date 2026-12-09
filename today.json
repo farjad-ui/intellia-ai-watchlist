@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-08T07:00:01.644816+00:00",
-  "previous_generated": "2026-12-07T07:00:01.915032+00:00",
-  "standfirst": "This issue covers ChatGPT dots reaching Plus users, new Claude Code releases, and a joint cryptography statement that clients may ask about.",
+  "generated": "2026-12-09T07:00:01.910851+00:00",
+  "previous_generated": "2026-12-08T07:00:01.644816+00:00",
+  "standfirst": "This issue covers Nano Banana 3 arriving in Google Search, ChatGPT's real estate plugins and the rest of the Sites video series.",
   "digest": [
-    "OpenAI made dots, its proactive ChatGPT assistant, available to Plus subscribers worldwide, and the Sites series now has episodes 1 and 3 in the mix for building small apps without a developer. Claude Code shipped 2.1.337 and 2.1.339, adding plugin installs from a git address and Haiku 5.5 on Bedrock, Vertex and Foundry. Amazon also released Ergo, an open-weight coding model.",
-    "The easiest things to try are the dots setup video and Sites episodes 1 and 3, which need only a ChatGPT account. The California Enterprise discount and the Salesforce plugin give you concrete points for public sector clients and clients who live in sales tools.",
-    "The week's big story is the joint statement from Anthropic and OpenAI on weaknesses in some online cryptography, so expect client questions about it. On tools, archify, Upscayl and the i-have-adhd skill are the lightest to try; the rest need a coding agent or technical help."
+    "Google brought Nano Banana 3, its image model, into Search this week, with step-by-step editing and transparent backgrounds, and the announcement was one of the most discussed items on Hacker News. Google Analytics also gained Ask Advisor for reviewing 2026 results, and Claude Code 2.1.340 added an admin setting to lock the effort level.",
+    "The easiest things to try are Nano Banana 3 in Search and ChatGPT Sites episodes 2, 4 and 5, which need only a browser or a ChatGPT account. The Real Estate and FurtherAI videos give you concrete industry examples to bring to clients in property and insurance.",
+    "Nano Banana 3 is the one story clients may raise. On tools, icm-architect, Voicebox and the Gemini holiday prompts are the lightest to try; the skill catalog, Agent-Reach and OpenCLI need a coding agent."
   ],
   "sections": [
     {
@@ -13,60 +13,60 @@
       "title": "Watch",
       "items": [
         {
-          "title": "ChatGPT dots setup covers email, calendar and your first task",
-          "url": "https://www.youtube.com/watch?v=HyOg_PdrvGg",
-          "source": "OpenAI",
-          "published": "2026-12-04T18:00:05+00:00",
-          "summary": "OpenAI walks through setting up a dot, the ChatGPT assistant that keeps working between chats, and handing it a first task.",
-          "thumbnail": "https://i.ytimg.com/vi/HyOg_PdrvGg/mqdefault.jpg"
-        },
-        {
-          "title": "Five real ways people use ChatGPT dots at work",
-          "url": "https://www.youtube.com/watch?v=jAz1aVwKWzM",
-          "source": "The AI Advantage",
-          "published": "2026-12-04T16:49:55+00:00",
-          "summary": "The AI Advantage shows five practical dot setups, such as flagging client emails and drafting replies you read before sending. Good ideas to copy.",
-          "thumbnail": "https://i.ytimg.com/vi/jAz1aVwKWzM/mqdefault.jpg"
-        },
-        {
-          "title": "ChatGPT Sites episode 1 builds a run-planning app without a developer",
-          "url": "https://www.youtube.com/watch?v=tivikEpFTIY",
-          "source": "OpenAI",
-          "published": "2026-12-04T07:00:10+00:00",
-          "summary": "Builds an app to plan and log runs, with one tip: ask for three layouts first and mix the parts you like. No coding needed.",
-          "thumbnail": "https://i.ytimg.com/vi/tivikEpFTIY/mqdefault.jpg"
-        },
-        {
-          "title": "ChatGPT Sites episode 3 connects Stripe, HubSpot and Slack to a site",
-          "url": "https://www.youtube.com/watch?v=Y0TCFh57s2A",
-          "source": "OpenAI",
-          "published": "2026-12-04T07:00:26+00:00",
-          "summary": "Shows whose account a Site uses when connected to tools, with a Stripe, HubSpot and Linear dashboard and a Slack message you review before posting.",
-          "thumbnail": "https://i.ytimg.com/vi/Y0TCFh57s2A/mqdefault.jpg"
-        },
-        {
-          "title": "Matthew Berman's weekly recap covers Qwen4, Amazon Ergo and MiniMax M4",
-          "url": "https://www.youtube.com/watch?v=nWHyXioJVzQ",
+          "title": "Matthew Berman on AI video editing and his free Scarlet editor",
+          "url": "https://www.youtube.com/watch?v=FKAAgghZliI",
           "source": "Matthew Berman",
-          "published": "2026-12-05T18:34:43+00:00",
-          "summary": "A video recap of the week's model news, from running Qwen4 locally to Amazon's open model and MiniMax M4 pricing. Sponsored by Firecrawl.",
-          "thumbnail": "https://i.ytimg.com/vi/nWHyXioJVzQ/mqdefault.jpg"
+          "published": "2026-12-09T04:33:20+00:00",
+          "summary": "A talk on AI video editing that points to Scarlet, a free open-source editor. Sponsored by Lovable, so treat the framing with care.",
+          "thumbnail": "https://i.ytimg.com/vi/FKAAgghZliI/mqdefault.jpg"
         },
         {
-          "title": "Fireship tests Amazon's Ergo, an open-weight coding model",
-          "url": "https://www.youtube.com/watch?v=jB7dhzsucMs",
-          "source": "Fireship",
-          "published": "2026-12-04T16:48:06+00:00",
-          "summary": "Amazon's 1.1 trillion parameter open model is pitched as an American alternative to Chinese ones, and this hands-on test checks whether it is any good.",
-          "thumbnail": "https://i.ytimg.com/vi/jB7dhzsucMs/mqdefault.jpg"
-        },
-        {
-          "title": "GoDaddy's security chief explains using OpenAI Daybreak for security work",
-          "url": "https://www.youtube.com/watch?v=82q_tzFR-BI",
+          "title": "ChatGPT for Real Estate adds plugins for listings, staging and closing",
+          "url": "https://www.youtube.com/watch?v=5dsbNngehvs",
           "source": "OpenAI",
-          "published": "2026-12-04T16:00:37+00:00",
-          "summary": "GoDaddy's CISO describes using AI across threat modeling, code review and automated penetration testing. A useful example for security-minded clients.",
-          "thumbnail": "https://i.ytimg.com/vi/82q_tzFR-BI/mqdefault.jpg"
+          "published": "2026-12-08T23:25:27+00:00",
+          "summary": "OpenAI shows a Real Estate Agent plugin plus partners for home search sites, buyer follow-ups and virtual staging. A model for industry-specific setups.",
+          "thumbnail": "https://i.ytimg.com/vi/5dsbNngehvs/mqdefault.jpg"
+        },
+        {
+          "title": "Sierra engineer used Codex to rebuild access controls in two days",
+          "url": "https://www.youtube.com/watch?v=xs5EmF0Wg_g",
+          "source": "OpenAI",
+          "published": "2026-12-08T18:38:59+00:00",
+          "summary": "Allen Chen had Codex agents write and browser-test over 100 pull requests, work he estimates would have taken three months. A useful client story.",
+          "thumbnail": "https://i.ytimg.com/vi/xs5EmF0Wg_g/mqdefault.jpg"
+        },
+        {
+          "title": "FurtherAI builds insurance agents that handle address changes end to end",
+          "url": "https://www.youtube.com/watch?v=rS0mS78XcGY",
+          "source": "OpenAI",
+          "published": "2026-12-07T20:26:37+00:00",
+          "summary": "Agents built on GPT-6 take an address-change call through to an updated policy inside existing insurer software. A concrete example of an industry deployment.",
+          "thumbnail": "https://i.ytimg.com/vi/rS0mS78XcGY/mqdefault.jpg"
+        },
+        {
+          "title": "ChatGPT Sites episode 2 covers sharing and who can edit",
+          "url": "https://www.youtube.com/watch?v=la8wDFOcAbM",
+          "source": "OpenAI",
+          "published": "2026-12-04T07:00:38+00:00",
+          "summary": "Uses a shared shopping list to show how a Site stores data for everyone, and how to choose who can use or edit it.",
+          "thumbnail": "https://i.ytimg.com/vi/la8wDFOcAbM/mqdefault.jpg"
+        },
+        {
+          "title": "ChatGPT Sites episode 4 adds AI inside the site itself",
+          "url": "https://www.youtube.com/watch?v=7WAElql7uJM",
+          "source": "OpenAI",
+          "published": "2026-12-04T07:00:15+00:00",
+          "summary": "Builds a photo booth that turns uploads into comic portraits using the OpenAI API, and explains how API billing differs from a ChatGPT subscription.",
+          "thumbnail": "https://i.ytimg.com/vi/7WAElql7uJM/mqdefault.jpg"
+        },
+        {
+          "title": "ChatGPT Sites episode 5 has a dot change your site on the go",
+          "url": "https://www.youtube.com/watch?v=rjs6HzIq_xc",
+          "source": "OpenAI",
+          "published": "2026-12-04T07:00:12+00:00",
+          "summary": "Shows asking a dot to switch a court-booking site to dark mode, and adding custom instructions so it always shows before and after.",
+          "thumbnail": "https://i.ytimg.com/vi/rjs6HzIq_xc/mqdefault.jpg"
         }
       ]
     },
@@ -75,59 +75,43 @@
       "title": "New models and tools",
       "items": [
         {
-          "title": "ChatGPT dots now come with Plus plans worldwide",
-          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-          "source": "OpenAI",
-          "published": "2026-12-02T00:00:00+00:00",
-          "summary": "Dots, the proactive assistant that handles everyday tasks across your apps, are now included with ChatGPT Plus. Easy to try on Plus.",
-          "thumbnail": null
-        },
-        {
-          "title": "OpenAI and Salesforce bring sales workflows into ChatGPT and dots",
-          "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-          "source": "OpenAI",
-          "published": "2026-12-02T01:05:00+00:00",
-          "summary": "An updated plugin connects sales, marketing and revenue operations workflows to ChatGPT and dots. Relevant if clients run Salesforce.",
-          "thumbnail": null
-        },
-        {
-          "title": "ChatGPT Enterprise gets 50% usage discount for California agencies",
-          "url": "https://openai.com/index/expanding-ai-access-california-government",
-          "source": "OpenAI",
-          "published": "2026-12-04T16:00:00+00:00",
-          "summary": "Eligible state and local agencies pay no monthly platform fee per user and get 50% off usage. Useful pricing example for public sector clients.",
-          "thumbnail": null
-        },
-        {
-          "title": "Cohere releases Transcribe 2, an open-weight speech recognition model",
-          "url": "https://cohere.com/blog/transcribe-2",
-          "source": "Hacker News",
-          "published": "2026-12-07T19:49:54+00:00",
-          "summary": "Cohere's new speech-to-text model has open weights and drew 334 points on Hacker News. Relevant to call-transcription projects, though running it needs engineers.",
-          "thumbnail": null
-        },
-        {
-          "title": "Claude Code 2.1.339 adds Haiku 5.5 on Bedrock, Vertex and Foundry",
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+          "title": "Claude Code 2.1.340 lets admins lock the effort level",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
           "source": "Claude Code releases",
-          "published": "2026-12-07T21:23:46+00:00",
-          "summary": "Cloud-hosted setups can now pick Haiku 5.5, and a new prompt warns before a session continues under a different account. Mostly for IT teams.",
+          "published": "2026-12-08T22:05:51+00:00",
+          "summary": "Admins can fix the effort level for the whole organization, and Vertex AI organizations get Google sign-in at login. Mostly for IT teams.",
           "thumbnail": null
         },
         {
-          "title": "Claude Code 2.1.337 installs plugins from a git address",
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
-          "source": "Claude Code releases",
-          "published": "2026-12-04T19:25:32+00:00",
-          "summary": "Typing /plugin install with a git address or owner/repo name now installs a plugin and starts using it straight away. Handy for sharing team plugins.",
+          "title": "Google Search now creates and edits images with Nano Banana 3",
+          "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+          "source": "Google",
+          "published": "2026-12-08T17:00:00+00:00",
+          "summary": "Google's image model supports step-by-step editing and transparent backgrounds inside Search. Nothing to install, so it is easy to try.",
           "thumbnail": null
         },
         {
-          "title": "Claude Code 2.1.335 adds remote MCP servers as claude.ai connectors",
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
+          "title": "Google Analytics adds Ask Advisor for reviewing 2026 results",
+          "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+          "source": "Google",
+          "published": "2026-12-08T17:00:00+00:00",
+          "summary": "Conversational Gemini insights help you diagnose performance and review the year before planning 2027. Useful for clients who live in Analytics.",
+          "thumbnail": null
+        },
+        {
+          "title": "Nano Banana 3 brings precise creative control to images",
+          "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+          "source": "Google DeepMind",
+          "published": "2026-12-08T14:20:38+00:00",
+          "summary": "DeepMind's own announcement of the image model behind the Search feature. Skim it for the capabilities before a client brings it up.",
+          "thumbnail": null
+        },
+        {
+          "title": "Claude Code 2.1.336 adds hooks and base URLs to managed settings",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
           "source": "Claude Code releases",
-          "published": "2026-12-03T00:17:36+00:00",
-          "summary": "A new terminal command adds a remote MCP server as a claude.ai connector on paid plans, so it is available in claude.ai.",
+          "published": "2026-12-03T20:16:11+00:00",
+          "summary": "Organization-managed settings now carry hooks and a status line, and a base URL for Bedrock, Foundry and other cloud connections. For IT admins.",
           "thumbnail": null
         }
       ]
@@ -137,51 +121,59 @@
       "title": "Tools and skills you can use",
       "items": [
         {
-          "title": "archify turns ideas or codebases into interactive diagrams",
-          "url": "https://github.com/tt-a1i/archify",
+          "title": "icm-architect skill turns a process into an agent-ready folder workspace",
+          "url": "https://github.com/RinDig/icm-architect",
           "source": "GitHub trending",
-          "published": "2026-12-08T07:00:01.644816+00:00",
-          "summary": "An agent skill for Claude Code, Codex and Cursor that produces diagrams or one-page answers from an idea or plan. Needs a coding agent installed.",
+          "published": "2026-12-09T07:00:01.910851+00:00",
+          "summary": "A skill that designs a process as a folder structure for an agent, or reorganizes an existing folder. Needs a coding agent.",
           "thumbnail": null
         },
         {
-          "title": "i-have-adhd skill makes coding agents lead with the answer",
-          "url": "https://github.com/ayghri/i-have-adhd",
+          "title": "Voicebox is an open-source AI voice studio for cloning and dictation",
+          "url": "https://github.com/jamiepine/voicebox",
           "source": "GitHub trending",
-          "published": "2026-12-08T07:00:01.644816+00:00",
-          "summary": "A skill that stops Claude Code and similar agents from burying the answer in long output. Installs like any other skill.",
+          "published": "2026-12-09T07:00:01.910851+00:00",
+          "summary": "Open-source voice studio for cloning voices and dictating text. Cloning needs the speaker's consent, so settle that before any client use.",
           "thumbnail": null
         },
         {
-          "title": "Upscayl is a free desktop AI image upscaler",
-          "url": "https://github.com/upscayl/upscayl",
+          "title": "Agent-Reach lets a coding agent read Twitter, Reddit and YouTube",
+          "url": "https://github.com/Panniantong/Agent-Reach",
           "source": "GitHub trending",
-          "published": "2026-12-08T07:00:01.644816+00:00",
-          "summary": "Free, open source app for Mac, Windows and Linux that enlarges low-resolution images. Install it like any desktop app; handy for slides and decks.",
+          "published": "2026-12-09T07:00:01.910851+00:00",
+          "summary": "One command-line tool that lets an agent search and read Twitter, Reddit and YouTube with no API fees. Handy for research; needs a coding agent.",
           "thumbnail": null
         },
         {
-          "title": "gflow-cli lets Claude generate Veo video and Imagen images",
-          "url": "https://github.com/ffroliva/gflow-cli",
+          "title": "Agentic Awesome Skills catalogs 3,000 skills for Claude Code and others",
+          "url": "https://github.com/sickn33/agentic-awesome-skills",
           "source": "GitHub trending",
-          "published": "2026-12-08T07:00:01.644816+00:00",
-          "summary": "An MCP server that adds Google Flow video and image generation to Claude Code or Claude Desktop. Free and independent of Google, so expect some setup.",
+          "published": "2026-12-09T07:00:01.910851+00:00",
+          "summary": "More than 3,000 reusable skills for Claude Code, Codex, Cursor and Gemini CLI, with local catalog search. Good for browsing, but picking one takes judgment.",
           "thumbnail": null
         },
         {
-          "title": "Google's DESIGN.md format describes a brand to coding agents",
-          "url": "https://github.com/google-labs-code/design.md",
+          "title": "OpenCLI turns websites into commands for agents using your logged-in Chrome",
+          "url": "https://github.com/jackwener/OpenCLI",
           "source": "GitHub trending",
-          "published": "2026-12-08T07:00:01.644816+00:00",
-          "summary": "A specification for writing down a visual identity so coding agents keep to it. Worth a look if you build client mockups with Claude Code.",
+          "published": "2026-12-09T07:00:01.910851+00:00",
+          "summary": "Lets Claude Code or Cursor drive sites through your logged-in Chrome, with 170 built-in site adapters. Powerful, so mind what it can access.",
           "thumbnail": null
         },
         {
-          "title": "wacrm is a self-hostable WhatsApp CRM template",
-          "url": "https://github.com/ArnasDon/wacrm",
-          "source": "GitHub trending",
-          "published": "2026-12-08T07:00:01.644816+00:00",
-          "summary": "Shared inbox, contacts, sales pipelines and broadcasts for WhatsApp, packaged as a template you fork and brand. Hosting needs technical help.",
+          "title": "us-gov-public-data is a new MCP server for US government datasets",
+          "url": "https://github.com/punkpeye/awesome-mcp-servers/commit/f3b8769d035ee0e29d8340dfd636a00bfe96c25f",
+          "source": "Awesome MCP servers list",
+          "published": "2026-12-08T23:47:13+00:00",
+          "summary": "An MCP server for US government public data, newly listed in a community directory. Check its README before relying on it.",
+          "thumbnail": null
+        },
+        {
+          "title": "Three Gemini holiday trends come with prompts to try",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+          "source": "Google",
+          "published": "2026-12-03T14:00:00+00:00",
+          "summary": "Google shares what Gemini trends show about gift shopping, travel and kitchen swaps, with prompts you can paste in today. Light and consumer-focused.",
           "thumbnail": null
         }
       ]
@@ -191,43 +183,51 @@
       "title": "Worth reading",
       "items": [
         {
-          "title": "Anthropic and OpenAI report weaknesses in some online cryptography",
-          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-          "source": "Anthropic",
-          "published": "2026-12-05T00:00:00+00:00",
-          "summary": "Both labs report weaknesses found while testing models and back the faster move to post-quantum standards. Clients may ask after last week's headlines.",
+          "title": "Commentary on Donald Knuth's lecture about Claude and programming",
+          "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+          "source": "Hacker News",
+          "published": "2026-12-08T14:48:53+00:00",
+          "summary": "A LessWrong post on Knuth's lecture, with 799 points and 546 comments on Hacker News. Useful for hearing how experts judge Claude.",
           "thumbnail": null
         },
         {
-          "title": "They are vibecoding in the field",
-          "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+          "title": "Blog asks whether local LLM development is finally practical",
+          "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
           "source": "Hacker News",
-          "published": "2026-12-07T17:00:54+00:00",
-          "summary": "A post about vibecoding in the field with 292 Hacker News comments. Read the thread to see how people talk about AI tools at work.",
+          "published": "2026-12-08T11:43:29+00:00",
+          "summary": "A blog post asking whether local models are ready for development work, with 314 Hacker News comments. Background for clients who want data in-house.",
           "thumbnail": null
         },
         {
-          "title": "Ask HN asks whether AI skill is irrelevant",
-          "url": "https://news.ycombinator.com/item?id=50796504",
+          "title": "OpenRouter publishes its State of AI 2026 report",
+          "url": "https://openrouter.ai/state-of-ai/2026",
           "source": "Hacker News",
-          "published": "2026-12-07T15:39:06+00:00",
-          "summary": "Hacker News discussion on whether skill with AI tools still matters, with 261 comments. Useful for framing how clients think about training their staff.",
+          "published": "2026-12-08T17:00:16+00:00",
+          "summary": "OpenRouter's State of AI report for 2026 drew 410 points on Hacker News. Skim it for numbers to cite in client conversations.",
           "thumbnail": null
         },
         {
-          "title": "OpenRouter's GPT-4 and GPT-3.5 endpoints go to GPT-4.1 mini and 4o",
-          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
-          "source": "Hacker News",
-          "published": "2026-12-06T00:55:53+00:00",
-          "summary": "A Bluesky post notes the old model names on OpenRouter serve different models. Worth knowing when a client's tool names a model.",
+          "title": "Google lists its November 2026 AI announcements in one post",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+          "source": "Google",
+          "published": "2026-12-03T17:00:00+00:00",
+          "summary": "A one-page recap of Google's AI updates for November, handy for catching up on anything you missed.",
           "thumbnail": null
         },
         {
-          "title": "Frostbyte is a lightweight Linear alternative built for Claude Code",
-          "url": "https://getfrostbyte.dev/?via=hn",
-          "source": "Hacker News",
-          "published": "2026-12-07T23:38:36+00:00",
-          "summary": "A Show HN project for tracking tasks that you and Claude Code share; 25 points so far. Early and aimed at developers.",
+          "title": "Pillsbury's AI chief on opening up the firm's legal knowledge",
+          "url": "https://openai.com/business/customer-stories/pillsbury",
+          "source": "OpenAI",
+          "published": "2026-12-03T08:00:00+00:00",
+          "summary": "Chief AI Officer Oz Benamram describes helping lawyers draw on the firm's prior work while judgment stays with them. A professional-services example for consultants.",
+          "thumbnail": null
+        },
+        {
+          "title": "Leave a Nest's CIO says his dot caught an outdated slide",
+          "url": "https://openai.com/business/customer-stories/leave-a-nest",
+          "source": "OpenAI",
+          "published": "2026-12-02T20:00:00+00:00",
+          "summary": "The day before a seminar, the CIO's dot spotted an old slide, and it also handles his Slack IT requests. A small, relatable example.",
           "thumbnail": null
         }
       ]
