@@ -1,93 +1,69 @@
 {
-  "generated": "2026-12-15T07:05:11.991043+00:00",
-  "previous_generated": "2026-12-11T07:00:01.964132+00:00",
-  "standfirst": "This issue is about OpenAI's GPT-6.3 Astra and Skydive, two new Claude Code releases, and a few tools you can try without an engineer.",
+  "generated": "2026-12-16T07:00:01.728713+00:00",
+  "previous_generated": "2026-12-15T07:05:11.991043+00:00",
+  "standfirst": "This issue covers Google's creative and coding-agent updates, a new Claude Code release, and a handful of tools and customer stories you can use with clients.",
   "digest": [
-    "OpenAI released GPT-6.3 Astra, its new flagship model, and introduced Skydive, which lets ChatGPT see and operate your Mac while you give it typed or voice instructions. Claude Code shipped 2.1.346 and 2.1.347, and DeepSeek and Google DeepMind each published model updates.",
-    "For a consultant, Skydive and Gemini Agent are the two to understand first, because clients will ask what an assistant that controls a computer can safely be allowed to do. Simon Willison's write-up and the Fireship video give a quick sense of how Astra compares with Claude.",
-    "On the practical side, the MIXI and CodeRabbit stories show non-engineers building real things with Codex, which is useful framing for clients asking who builds software. The tools section is lighter this week: HyperFrames and the YouTube skills are the easiest to try, and the OpenAI skills catalog is worth browsing for ideas."
+    "Google had the busiest day. Flow got an agent that turns a brief into a multi-shot video, Lyria 4 moved music generation toward co-production, and Google AI Ultra plans now work inside several third-party coding agents. Claude Code shipped 2.1.348 with small quality-of-life changes.",
+    "For a consultant, the Flow agent and the Ultra plan change are the ones to understand. Both show vendors bundling agents into existing subscriptions, which is the pricing conversation clients are starting to have.",
+    "There are no videos in the pool today, so the Watch section is empty. The tools section leans on things you can try in an afternoon: Microsoft's markitdown for turning Office files into text an assistant can read, plus two MCP servers for checking drafts and extracting data with citations.",
+    "In reading, OpenAI's enterprise report and Google's usage data give you numbers to quote when a client asks how far along everyone else is."
   ],
   "sections": [
     {
       "key": "watch",
       "title": "Watch",
-      "items": [
-        {
-          "title": "GPT-6.3 Astra tested against Claude on a 3D horse",
-          "url": "https://www.youtube.com/watch?v=kQf7sUyjQ_o",
-          "source": "Fireship",
-          "published": "2026-12-14T17:44:23+00:00",
-          "summary": "Fireship on OpenAI's new flagship, out 24 days after the last one, with a test of whether it beats Claude. Includes a sponsor read.",
-          "thumbnail": "https://i.ytimg.com/vi/kQf7sUyjQ_o/mqdefault.jpg"
-        },
-        {
-          "title": "Claude Projects tested on a product launch and an energy plan",
-          "url": "https://www.youtube.com/watch?v=QRmXjzWfMAo",
-          "source": "The AI Advantage",
-          "published": "2026-12-11T20:00:35+00:00",
-          "summary": "Hands-on test of the new Claude Projects: how Claude splits up the work, and how a confetti button became a Mac app. Includes promotion.",
-          "thumbnail": "https://i.ytimg.com/vi/QRmXjzWfMAo/mqdefault.jpg"
-        }
-      ]
+      "items": []
     },
     {
       "key": "models",
       "title": "New models and tools",
       "items": [
         {
-          "title": "Claude Code 2.1.347 adds an eval builder for code review",
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
-          "source": "Claude Code releases",
-          "published": "2026-12-14T19:55:28+00:00",
-          "summary": "/eval-builder (beta on paid plans) tests /code-review on your past pull requests, and a new prompt lets you allow actions auto mode blocked.",
+          "title": "Google Flow gets an agent that turns briefs into videos",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+          "source": "Google",
+          "published": "2026-12-15T18:00:00+00:00",
+          "summary": "An experimental preview for AI Ultra subscribers that builds finished multi-shot videos from a written brief in one workspace. Easy to try if you have the plan.",
           "thumbnail": null
         },
         {
-          "title": "Claude Code 2.1.346 lets sandboxed commands create git repositories",
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
-          "source": "Claude Code releases",
-          "published": "2026-12-11T19:54:56+00:00",
-          "summary": "A macOS sandbox setting allows cloning or creating repos inside your project, and plugin uninstall now warns about leftover saved secrets. Mostly for admins.",
-          "thumbnail": null
-        },
-        {
-          "title": "OpenAI introduces GPT-6.3 Astra as its new flagship model",
-          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-          "source": "OpenAI",
-          "published": "2026-12-11T19:00:00+00:00",
-          "summary": "OpenAI's new flagship for what it calls your hardest work. Expect clients to ask how it compares with Claude and Gemini.",
-          "thumbnail": null
-        },
-        {
-          "title": "ChatGPT Skydive sees and operates your Mac in real time",
-          "url": "https://openai.com/index/meet-skydive",
-          "source": "OpenAI",
-          "published": "2026-12-14T18:00:00+00:00",
-          "summary": "Give typed or voice instructions and guide it while it works. Drew over 1,100 comments on Hacker News, so clients may raise it.",
-          "thumbnail": null
-        },
-        {
-          "title": "Google publishes an overview of Gemini Agent",
-          "url": "https://gemini.google/overview/agent/",
-          "source": "Hacker News",
-          "published": "2026-12-14T17:12:31+00:00",
-          "summary": "Google's own description of the agent. Skim it to see what it does before a client asks; 500 points on Hacker News.",
-          "thumbnail": null
-        },
-        {
-          "title": "DeepSeek releases a v4.1 Flash model update",
-          "url": "https://api-docs.deepseek.com/zh-cn/updates/",
-          "source": "Hacker News",
-          "published": "2026-12-14T12:40:17+00:00",
-          "summary": "Listed in the API update notes, which are in Chinese. Over 2,000 points on Hacker News, so clients may ask about it.",
-          "thumbnail": null
-        },
-        {
-          "title": "Google's Nano Banana 3 adds precise control to image editing",
-          "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+          "title": "Lyria 4 moves Google's music generation toward co-production",
+          "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
           "source": "Google DeepMind",
-          "published": "2026-12-08T14:20:38+00:00",
-          "summary": "Google DeepMind's new image model, pitched as giving precise creative control. Check the post for where to try it.",
+          "published": "2026-12-15T18:01:30+00:00",
+          "summary": "Google DeepMind's new music model, framed as working alongside a musician. The post is the place to check how and where you can use it.",
+          "thumbnail": null
+        },
+        {
+          "title": "Claude Code 2.1.348 adds attachments to prompt hooks",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
+          "source": "Claude Code releases",
+          "published": "2026-12-15T20:07:02+00:00",
+          "summary": "Hooks now receive the images and documents sent with a prompt, and fullscreen mode gains keys for selecting text and opening links. Mostly useful for admins.",
+          "thumbnail": null
+        },
+        {
+          "title": "Google AI Ultra plans now work in third-party coding agents",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+          "source": "Google",
+          "published": "2026-12-09T22:30:00+00:00",
+          "summary": "Ultra subscribers can use Gemini 4 in Amp, OpenCode, Pi, OpenClaw and others without a separate bill. Worth knowing when a client asks about coding-agent costs.",
+          "thumbnail": null
+        },
+        {
+          "title": "Claude Code 2.1.345 lets you resume failed workflows",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
+          "source": "Claude Code releases",
+          "published": "2026-12-10T22:04:55+00:00",
+          "summary": "Press p in /workflows to restart a workflow that failed or was stopped, and agents that already finished do not run again. Also adds Shift-click text selection.",
+          "thumbnail": null
+        },
+        {
+          "title": "Google Playground expands to 30 more countries and 40 languages",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+          "source": "Google",
+          "published": "2026-12-10T17:00:00+00:00",
+          "summary": "Lets anyone build and share browser games without writing code. A low-effort way to show a client what prompt-to-app looks like.",
           "thumbnail": null
         }
       ]
@@ -97,35 +73,59 @@
       "title": "Tools and skills you can use",
       "items": [
         {
-          "title": "HyperFrames turns HTML into video, with Claude Code or a free app",
-          "url": "https://github.com/heygen-com/hyperframes",
+          "title": "Microsoft markitdown converts Office files and PDFs to Markdown",
+          "url": "https://github.com/microsoft/markitdown",
           "source": "GitHub trending",
-          "published": "2026-12-15T07:05:11.991043+00:00",
-          "summary": "HeyGen's open-source video editor: edit your own footage or make a new video, then render an MP4. Works with Claude Code or the free Studio app.",
+          "published": "2026-12-16T07:00:01.728713+00:00",
+          "summary": "Turns Word, Excel, PowerPoint and other files into clean text that an AI assistant reads well. Needs a short Python install, so ask a colleague to set it up once.",
           "thumbnail": null
         },
         {
-          "title": "Eleven Claude skills help run a YouTube channel",
-          "url": "https://github.com/Jakeschincariol/youtube-agent-skill",
+          "title": "Anthropic keeps an official directory of Claude Code plugins",
+          "url": "https://github.com/anthropics/claude-plugins-official",
           "source": "GitHub trending",
-          "published": "2026-12-15T07:05:11.991043+00:00",
-          "summary": "Skills for scripts, titles, thumbnails, edit lists and finding where viewers leave. Free and MIT licensed, handy for clients with a channel to grow.",
+          "published": "2026-12-16T07:00:01.728713+00:00",
+          "summary": "Anthropic's own list of vetted plugins. A safer first stop than random repositories when you want to extend Claude Code.",
           "thumbnail": null
         },
         {
-          "title": "OpenAI publishes a skills catalog for Codex",
-          "url": "https://github.com/openai/skills",
-          "source": "GitHub trending",
-          "published": "2026-12-15T07:05:11.991043+00:00",
-          "summary": "A repository of ready-made Codex skills. Worth browsing for ideas to copy into your own Claude skills; the listing gives few details.",
+          "title": "Second Read reviews your drafts and cites its evidence",
+          "url": "https://github.com/punkpeye/awesome-mcp-servers/commit/5b8ae195a657ec6566d68eb961bc1b84c1a9565d",
+          "source": "Awesome MCP servers list",
+          "published": "2026-12-15T22:49:49+00:00",
+          "summary": "A local MCP server listed under Research that checks a draft against sources and shows where each point comes from. Handy for client reports.",
           "thumbnail": null
         },
         {
-          "title": "Awesome LLM Apps collects 100+ free agents, skills and RAG apps",
-          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+          "title": "doc2schema extracts structured data from documents with source citations",
+          "url": "https://github.com/punkpeye/awesome-mcp-servers/commit/85aa8f4b0b86892187998ea705d202d3a5506534",
+          "source": "Awesome MCP servers list",
+          "published": "2026-12-11T20:21:23+00:00",
+          "summary": "An MCP server that pulls fields out of documents into valid JSON and points back to the source text. Useful for contract or invoice review pilots.",
+          "thumbnail": null
+        },
+        {
+          "title": "n24q02m workspace MCP server joins the productivity list",
+          "url": "https://github.com/punkpeye/awesome-mcp-servers/commit/c6a02b5c03720217b27b6cc1526fd30c1eb7497f",
+          "source": "Awesome MCP servers list",
+          "published": "2026-12-13T12:09:41+00:00",
+          "summary": "Added under Workplace and Productivity in the MCP directory. The listing says little, so read the repository before trying it.",
+          "thumbnail": null
+        },
+        {
+          "title": "VoiceStudio runs voice cloning, dubbing and transcription locally",
+          "url": "https://github.com/debpalash/VoiceStudio",
           "source": "GitHub trending",
-          "published": "2026-12-15T07:05:11.991043+00:00",
-          "summary": "A free catalog of example AI agents and apps to browse for ideas. Some will need a developer to run, so start with the simplest.",
+          "published": "2026-12-16T07:00:01.728713+00:00",
+          "summary": "An open-source alternative to ElevenLabs that works offline, covering dubbing, dictation and audiobooks. Check licensing before using cloned voices for clients.",
+          "thumbnail": null
+        },
+        {
+          "title": "context-mode keeps bulky tool output out of your agent's context",
+          "url": "https://github.com/mksglu/context-mode",
+          "source": "GitHub trending",
+          "published": "2026-12-16T07:00:01.728713+00:00",
+          "summary": "A free local plugin for Claude Code and similar agents that claims far fewer bytes in context, so long sessions last longer. Quick to install.",
           "thumbnail": null
         }
       ]
@@ -135,35 +135,35 @@
       "title": "Worth reading",
       "items": [
         {
-          "title": "Simon Willison tests GPT-6.3 Astra on video and 3D modeling",
-          "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-          "source": "Hacker News",
-          "published": "2026-12-15T00:41:50+00:00",
-          "summary": "A hands-on write-up from a well-known AI blogger on what the new model produces, with 476 points on Hacker News.",
-          "thumbnail": null
-        },
-        {
-          "title": "MIXI teams use Codex to test mobile games and build tools",
-          "url": "https://openai.com/business/customer-stories/mixi-codex",
+          "title": "OpenAI says the gap between AI-using companies is widening",
+          "url": "https://openai.com/index/enterprise-ai-in-2027",
           "source": "OpenAI",
-          "published": "2026-12-14T00:00:00+00:00",
-          "summary": "One employee who had never coded connected a robot to a sensor in about a week. Useful proof point for clients asking who builds software.",
+          "published": "2026-12-15T06:00:00+00:00",
+          "summary": "Enterprise use more than doubled in 2026 and agents spread across industries. Good source of numbers for client conversations, though it is a vendor's view.",
           "thumbnail": null
         },
         {
-          "title": "A CodeRabbit designer takes ideas to production with Codex",
-          "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+          "title": "Google's ATLAS data: AI touches 4 in 5 occupations",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+          "source": "Google",
+          "published": "2026-12-15T14:00:00+00:00",
+          "summary": "Three findings from 60 million AI interactions, including that 9 in 10 conversations happen outside work. A quick read on where adoption really is.",
+          "thumbnail": null
+        },
+        {
+          "title": "Meesho lets AI clear low-risk pull requests with Codex",
+          "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
           "source": "OpenAI",
-          "published": "2026-12-14T00:00:00+00:00",
-          "summary": "Designer Isabella Wang goes from her first pull request to a customer-loved animation using Codex. Shows what a non-engineer can ship.",
+          "published": "2026-12-15T08:00:00+00:00",
+          "summary": "The system checks for proven bugs and sends riskier changes to humans. A clear pattern for how much review to automate.",
           "thumbnail": null
         },
         {
-          "title": "Nubank will offer an MCP server for AI agents",
-          "url": "https://nu-mcp.nubank.com.br/?lang=en",
-          "source": "Hacker News",
-          "published": "2026-12-15T01:24:02+00:00",
-          "summary": "A large Brazilian bank opening its services to agents through MCP. A concrete example for financial clients asking how agents will connect.",
+          "title": "Mozilla found 146 Firefox bugs in three weeks with GPT-6 Cyber",
+          "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+          "source": "OpenAI",
+          "published": "2026-12-11T00:00:00+00:00",
+          "summary": "Engineers still assess every finding and review fixes before release. Shows the human-in-the-loop setup clients should expect from any AI testing work.",
           "thumbnail": null
         }
       ]
