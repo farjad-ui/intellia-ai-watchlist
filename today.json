@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-26T07:00:01.280111+00:00",
-  "previous_generated": "2026-12-25T07:00:01.234154+00:00",
-  "standfirst": "A quieter day after the Claude 5.6 launch, with first hands-on reactions, a few OpenAI previews and some skills worth trying.",
+  "generated": "2026-12-27T07:00:01.300596+00:00",
+  "previous_generated": "2026-12-26T07:00:01.280111+00:00",
+  "standfirst": "A weekend issue built around the Claude 5.6 models, with video tests, pricing and a few tools worth an afternoon.",
   "digest": [
-    "It is a light news day. Claude Code 2.1.358 shipped a small Windows fix, and OpenAI published previews of editable animation, a Voyager early-access program and a game-building case study. Most of the week's attention is on how Claude Opus 5.6 behaves in real use.",
-    "For a consultant, the useful signal is in the hands-on reports. Matthew Berman found Opus 5.6 impressive but needed to keep checking its answers, and an Anthropic employee confirmed it can be overly cautious about rules. Expect clients to ask about both, plus data privacy after opting out of training.",
-    "In tools, there are new skills for writing LinkedIn posts, a Google collection of Gemini demo prompts, and an app for steering Claude Code and Codex from your phone. The Watch section has several short videos on using Codex and Claude without writing code."
+    "Claude Opus 5.6 and Sonnet 5.6 are the main change this week. Both are now the default models in Claude Code on most plans, with a 1M context window. Opus costs $4/$20 per million tokens and Sonnet $2/$10.",
+    "For a consultant, the practical points are cost and behaviour. The prices give you numbers for client budgets, and several creators have posted hands-on tests, including one on how many things the new models refuse to do. OpenAI also moved its ChatGPT for Financial Services to GPT-6.3 Astra, which matters if you work with finance teams.",
+    "In tools, there is a document converter that prepares PDFs and Office files for AI, a design skill for interfaces, and a set of Claude skills for running a YouTube channel. Two reading picks cover how fast open models catch up on laptops and why many new products struggle to find users."
   ],
   "sections": [
     {
@@ -13,60 +13,44 @@
       "title": "Watch",
       "items": [
         {
-          "title": "Berman shares four ways to use Codex without writing code",
-          "url": "https://www.youtube.com/shorts/gLkEuE8vud8",
-          "source": "Matthew Berman",
-          "published": "2026-12-22T20:03:38+00:00",
-          "summary": "Matthew Berman lists four ways he uses Codex without writing code. A short video with ideas a non-engineer can copy.",
-          "thumbnail": "https://i.ytimg.com/vi/gLkEuE8vud8/mqdefault.jpg"
+          "title": "Fireship covers Claude 5.6 and its growing list of refusals",
+          "url": "https://www.youtube.com/watch?v=aPqG5OIbiJo",
+          "source": "Fireship",
+          "published": "2026-12-22T20:12:56+00:00",
+          "summary": "A fast look at what Opus and Sonnet 5.6 can do and what they refuse. Useful context before clients ask about guardrails.",
+          "thumbnail": "https://i.ytimg.com/vi/aPqG5OIbiJo/mqdefault.jpg"
         },
         {
-          "title": "Claude builds a 3v3 multiplayer game in three prompts",
-          "url": "https://www.youtube.com/shorts/ImwWIVOLttw",
-          "source": "Matthew Berman",
-          "published": "2026-12-24T16:06:20+00:00",
-          "summary": "A short demo of Claude producing a working team game from three prompts. Useful for showing a client how quickly Claude can build.",
-          "thumbnail": "https://i.ytimg.com/vi/ImwWIVOLttw/mqdefault.jpg"
+          "title": "Matt Wolfe asks Claude Opus 5.6 to impress him",
+          "url": "https://www.youtube.com/watch?v=JZEhiOPv0Fs",
+          "source": "Matt Wolfe",
+          "published": "2026-12-22T06:20:38+00:00",
+          "summary": "Wolfe gives the new Opus 5.6 a free-form challenge to impress him. Good for seeing its range without reading release notes.",
+          "thumbnail": "https://i.ytimg.com/vi/JZEhiOPv0Fs/mqdefault.jpg"
         },
         {
-          "title": "Berman finds Claude Opus 5.6 confusing in hands-on use",
-          "url": "https://www.youtube.com/watch?v=8uLH3ik23T0",
-          "source": "Matthew Berman",
-          "published": "2026-12-21T19:56:42+00:00",
-          "summary": "A hands-on test where Opus 5.6 builds a game quickly but needs constant answer-checking on a real project. Includes which model he would use today.",
-          "thumbnail": "https://i.ytimg.com/vi/8uLH3ik23T0/mqdefault.jpg"
+          "title": "Matt Wolfe tests Claude 5.6 live on stream",
+          "url": "https://www.youtube.com/watch?v=e_MSUMAZ3B0",
+          "source": "Matt Wolfe",
+          "published": "2026-12-22T02:06:45+00:00",
+          "summary": "A livestream of Wolfe trying the new Claude models and other tools in real time. Long and unscripted, so skim for what interests you.",
+          "thumbnail": "https://i.ytimg.com/vi/e_MSUMAZ3B0/mqdefault.jpg"
         },
         {
-          "title": "Berman's early access look at Opus 5.6 leaves him confused",
-          "url": "https://www.youtube.com/shorts/vGr-k5-8p_I",
-          "source": "Matthew Berman",
-          "published": "2026-12-21T20:59:48+00:00",
-          "summary": "A short first impression of Opus 5.6 from early access. Quick to watch if you want a view beyond the release notes.",
-          "thumbnail": "https://i.ytimg.com/vi/vGr-k5-8p_I/mqdefault.jpg"
+          "title": "Matt Wolfe tests an AI travel agent on a business trip",
+          "url": "https://www.youtube.com/shorts/q91oImliFYw",
+          "source": "Matt Wolfe",
+          "published": "2026-12-23T15:00:26+00:00",
+          "summary": "Wolfe tries a free AI travel agent, Navan Edge, during a hectic CES trip. A short video, and it is sponsored.",
+          "thumbnail": "https://i.ytimg.com/vi/q91oImliFYw/mqdefault.jpg"
         },
         {
-          "title": "Berman argues you are probably overpaying for AI",
-          "url": "https://www.youtube.com/shorts/sjfjJHDqlNU",
-          "source": "Matthew Berman",
-          "published": "2026-12-25T20:05:42+00:00",
-          "summary": "A short video on AI costs and where people overspend. Worth a minute before a client asks how to budget for AI.",
-          "thumbnail": "https://i.ytimg.com/vi/sjfjJHDqlNU/mqdefault.jpg"
-        },
-        {
-          "title": "Berman explains a new way to prompt AI in under three minutes",
-          "url": "https://www.youtube.com/shorts/2iuzNvgB5OY",
-          "source": "Matthew Berman",
-          "published": "2026-12-24T22:09:39+00:00",
-          "summary": "A three-minute lesson on prompting differently. A quick one to pass to colleagues who are still learning to get good answers from AI.",
-          "thumbnail": "https://i.ytimg.com/vi/2iuzNvgB5OY/mqdefault.jpg"
-        },
-        {
-          "title": "Berman tests whether AI can replace his video editors",
-          "url": "https://www.youtube.com/shorts/0rGFaMgK-5w",
-          "source": "Matthew Berman",
-          "published": "2026-12-25T22:03:13+00:00",
-          "summary": "A short hands-on test of AI doing a video editor's job. Useful when clients ask which creative work can be automated today.",
-          "thumbnail": "https://i.ytimg.com/vi/0rGFaMgK-5w/mqdefault.jpg"
+          "title": "Fireship reviews Anthropic's Rattle, a language built for AI agents",
+          "url": "https://www.youtube.com/watch?v=04MpTEsSTHE",
+          "source": "Fireship",
+          "published": "2026-12-21T20:12:46+00:00",
+          "summary": "Anthropic open-sourced a Rust-like language that refuses unproven code. Mostly of interest to developers, but it shows where agent tooling is heading.",
+          "thumbnail": "https://i.ytimg.com/vi/04MpTEsSTHE/mqdefault.jpg"
         }
       ]
     },
@@ -75,43 +59,35 @@
       "title": "New models and tools",
       "items": [
         {
-          "title": "Claude Code 2.1.358 improves auto mode checks for Windows deletes",
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
-          "source": "Claude Code releases",
-          "published": "2026-12-24T03:55:01+00:00",
-          "summary": "Windows auto mode now checks delete commands in Git Bash instead of asking or refusing. Only matters if your team runs Claude Code on Windows.",
-          "thumbnail": null
-        },
-        {
-          "title": "OpenAI previews AI tools for fully editable animations",
-          "url": "https://openai.com/index/animating-worlds",
-          "source": "OpenAI",
-          "published": "2026-12-23T00:00:00+00:00",
-          "summary": "A deeper preview of how artists can create and refine animations that stay editable. Interesting for creative and media clients, though it is a preview.",
-          "thumbnail": null
-        },
-        {
-          "title": "OpenAI Voyager gives companies early access to upcoming AI capabilities",
-          "url": "https://openai.com/index/voyager",
-          "source": "OpenAI",
-          "published": "2026-12-21T14:00:00+00:00",
-          "summary": "A new program for companies and researchers to use OpenAI's next capabilities early. Ask whether a client qualifies.",
-          "thumbnail": null
-        },
-        {
-          "title": "OpenAI builds two games in two weeks with GPT-Ada",
-          "url": "https://openai.com/index/next-generation-game-development",
-          "source": "OpenAI",
-          "published": "2026-12-21T05:44:00+00:00",
-          "summary": "A write-up of two games built quickly, one adapted from a film and one from scratch. Shows what AI can speed up in production.",
-          "thumbnail": null
-        },
-        {
-          "title": "Hebbia gets answers in 40% fewer steps with GPT-6.3 Astra",
-          "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-          "source": "OpenAI",
+          "title": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "source": "Anthropic",
           "published": "2026-12-21T00:00:00+00:00",
-          "summary": "A customer story about deal teams spending less time piecing together numbers. Useful evidence if you pitch AI to finance clients.",
+          "summary": "New models for coding, analysis and everyday reports and reviews. Both are the default in Claude Code, so your team may already use them.",
+          "thumbnail": null
+        },
+        {
+          "title": "Claude Code 2.1.354 adds Opus 5.6 and Sonnet 5.6",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
+          "source": "Claude Code releases",
+          "published": "2026-12-21T19:35:06+00:00",
+          "summary": "Lists the 5.6 prices: Opus at $4/$20 and Sonnet at $2/$10 per million tokens, both with 1M context. Handy for client cost questions.",
+          "thumbnail": null
+        },
+        {
+          "title": "ChatGPT for Financial Services moves to GPT-6.3 Astra",
+          "url": "https://openai.com/index/chatgpt-financial-services-updates",
+          "source": "OpenAI",
+          "published": "2026-12-22T19:00:00+00:00",
+          "summary": "OpenAI adds financial search, company screening and more data to its finance-focused ChatGPT. Relevant if you advise banks, funds or finance teams.",
+          "thumbnail": null
+        },
+        {
+          "title": "Google shares 70 AI tips and prompts from 2026",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+          "source": "Google",
+          "published": "2026-12-21T16:00:00+00:00",
+          "summary": "Tips for Gemini, Gemini Notebook, AI Mode in Search and Photos. Easy to try today and good material for a client workshop.",
           "thumbnail": null
         }
       ]
@@ -121,43 +97,43 @@
       "title": "Tools and skills you can use",
       "items": [
         {
-          "title": "linkedin-skills adds 12 Claude skills for writing LinkedIn posts",
-          "url": "https://github.com/sergebulaev/linkedin-skills",
+          "title": "MinerU converts PDFs and Office files into AI-ready Markdown",
+          "url": "https://github.com/opendatalab/MinerU",
           "source": "GitHub trending",
-          "published": "2026-12-26T07:00:01.280111+00:00",
-          "summary": "Twelve skills that draft posts, write comments and plan a publishing cadence. MIT licensed, but they run from the terminal in Claude Code or Codex.",
+          "published": "2026-12-27T07:00:01.300596+00:00",
+          "summary": "Turns complex documents into clean Markdown or JSON that AI tools read well. Useful for feeding client reports into Claude; some technical setup.",
           "thumbnail": null
         },
         {
-          "title": "t3code controls Claude Code and Codex from a computer or phone",
-          "url": "https://github.com/pingdotgg/t3code",
+          "title": "ui-ux-pro-max-skill gives AI design guidance for UI and UX work",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
           "source": "GitHub trending",
-          "published": "2026-12-26T07:00:01.280111+00:00",
-          "summary": "An app for running your coding agents from any device. Handy if you start tasks away from your desk, though it assumes an existing setup.",
+          "published": "2026-12-27T07:00:01.300596+00:00",
+          "summary": "A skill that helps Claude produce more professional interface designs across platforms. Useful for mockups and prototypes; install as a Claude skill.",
           "thumbnail": null
         },
         {
-          "title": "Google's demolab shares prompts and skills behind Gemini demos",
-          "url": "https://github.com/google-gemini/demolab",
+          "title": "Horizon builds a daily AI news briefing in English and Chinese",
+          "url": "https://github.com/Thysrael/Horizon",
           "source": "GitHub trending",
-          "published": "2026-12-26T07:00:01.280111+00:00",
-          "summary": "Skills, prompts and scripts used to build Gemini demos, so you can reproduce them. Good source of ideas for client showcases.",
+          "published": "2026-12-27T07:00:01.300596+00:00",
+          "summary": "An AI news radar that generates daily briefings. Could keep you current on a client's industry, though it needs some setup to run.",
           "thumbnail": null
         },
         {
-          "title": "agent-sprite-forge turns a request into 2D game art and games",
-          "url": "https://github.com/0x0funky/agent-sprite-forge",
+          "title": "youtube-agent-skill adds eleven Claude skills for running a YouTube channel",
+          "url": "https://github.com/Jakeschincariol/youtube-agent-skill",
           "source": "GitHub trending",
-          "published": "2026-12-26T07:00:01.280111+00:00",
-          "summary": "Skills that generate characters, maps and whole browser games from a plain description. Fun for a workshop demo; expect some setup.",
+          "published": "2026-12-27T07:00:01.300596+00:00",
+          "summary": "Skills for scripts, titles, thumbnails, edit lists and Shorts cutting. Free and MIT licensed; useful if a client runs video marketing.",
           "thumbnail": null
         },
         {
-          "title": "Cindy is an open-source AI agent that works out of the box",
-          "url": "https://github.com/makecindy/cindy",
+          "title": "autoresearch-genealogy gives Claude Code templates for family history research",
+          "url": "https://github.com/mattprusak/autoresearch-genealogy",
           "source": "GitHub trending",
-          "published": "2026-12-26T07:00:01.280111+00:00",
-          "summary": "An open-source agent that says it works without setup. Worth a quick try, though we have not tested its claims.",
+          "published": "2026-12-27T07:00:01.300596+00:00",
+          "summary": "Structured prompts, note templates and archive guides for AI-assisted research. A niche topic, but a good model for building research workflows.",
           "thumbnail": null
         }
       ]
@@ -167,27 +143,19 @@
       "title": "Worth reading",
       "items": [
         {
-          "title": "Anthropic employee confirms Opus 5.6 is paranoid about rules and guardrails",
-          "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+          "title": "Epoch AI finds laptop-sized open models trail the frontier by 11 months",
+          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
           "source": "Hacker News",
-          "published": "2026-12-25T19:58:31+00:00",
-          "summary": "An employee's post on Opus 5.6 being overly cautious about rules, with 194 comments. Useful context if it declines requests on client work.",
+          "published": "2026-12-26T16:19:19+00:00",
+          "summary": "Analysis of how long frontier-level ability takes to reach open models small enough for a laptop. Useful for client talks on running AI locally.",
           "thumbnail": null
         },
         {
-          "title": "Ask HN asks whether Anthropic uses opted-out Claude traces",
-          "url": "https://news.ycombinator.com/item?id=51050528",
+          "title": "Tell HN thread says everyone is building and no one is using",
+          "url": "https://news.ycombinator.com/item?id=51061881",
           "source": "Hacker News",
-          "published": "2026-12-25T15:34:21+00:00",
-          "summary": "A discussion with 198 comments on data use after opting out. Clients will ask about privacy, so know what people are asking.",
-          "thumbnail": null
-        },
-        {
-          "title": "Google builds a supply chain AI platform with ADK and MCP",
-          "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
-          "source": "Hacker News",
-          "published": "2026-12-25T17:35:19+00:00",
-          "summary": "A real internal example of agents connected to company systems through MCP. Useful as a reference when explaining the pattern to clients.",
+          "published": "2026-12-26T15:10:46+00:00",
+          "summary": "A busy thread, 1,100 comments, on a flood of new products and too few users. Worth skimming before client talks about adoption.",
           "thumbnail": null
         }
       ]
