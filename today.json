@@ -1,109 +1,36 @@
 {
-  "generated": "2026-12-29T07:00:01.625158+00:00",
-  "previous_generated": "2026-12-28T07:43:11.095449+00:00",
-  "standfirst": "Today is mostly practical prompting videos, a Claude API skills update, and a few reading picks on Claude's device check.",
+  "generated": "2026-12-31T07:22:54.126745+00:00",
+  "previous_generated": "2026-12-29T07:00:01.625158+00:00",
+  "standfirst": "A quiet New Year's Eve issue: Google's 2026 recap, skills you can install in an afternoon, and a plain guide to how LLMs work.",
   "digest": [
-    "It is another quiet week between Christmas and New Year. The main product news is OpenAI's ChatGPT for Financial Services, now running on GPT-6.3 Astra, and Anthropic's update to its claude-api skill for Opus 5.6 and Sonnet 5.6.",
-    "For a consultant, the most useful items are the short prompting videos from Matthew Berman. They are quick to watch and each gives you something to try in an ordinary chat window. The finance update matters if you advise investment teams.",
-    "In tools, there are a few you could try without an engineer: a PDF-to-text converter, an open-source research agent, a personal news filter and a memory layer shared between Claude and ChatGPT. The one story clients may raise is Claude Desktop's device check, which drew a long discussion on Hacker News and has a support page from Anthropic."
+    "Nothing major launched this week. Google published its 2026 recap of 60 announcements and a December roundup, which is a quick way to catch up on Gemini and Search features before the new year.",
+    "The most useful finds are in tools. There are ready-made marketing skills for Claude Code, a way to let an agent read sites like Reddit and YouTube, and a scanner that checks skills for risks before you install them. All of them can be tried without an engineer, though some need a terminal.",
+    "Claude's device check is still in the news. A new Hacker News thread says Anthropic swapped one check for another, so clients who raised it earlier may ask again. There are no video picks today because the feeds had none."
   ],
   "sections": [
     {
       "key": "watch",
       "title": "Watch",
-      "items": [
-        {
-          "title": "Matthew Berman shares prompting lessons he took from xQc",
-          "url": "https://www.youtube.com/shorts/marIaGdmOlg",
-          "source": "Matthew Berman",
-          "published": "2026-12-27T16:05:11+00:00",
-          "summary": "A short video on prompting habits picked up from a streamer's AI use. Quick to watch, and you can try the idea in any chat tool.",
-          "thumbnail": "https://i.ytimg.com/vi/marIaGdmOlg/mqdefault.jpg"
-        },
-        {
-          "title": "Matthew Berman explains a prompting trick from xQc",
-          "url": "https://www.youtube.com/shorts/b_qmIKZmGBE",
-          "source": "Matthew Berman",
-          "published": "2026-12-28T16:09:28+00:00",
-          "summary": "Another short from the same series, with one prompting technique you can borrow. Takes a minute or two to watch.",
-          "thumbnail": "https://i.ytimg.com/vi/b_qmIKZmGBE/mqdefault.jpg"
-        },
-        {
-          "title": "Matthew Berman says why your AI prompts are not working",
-          "url": "https://www.youtube.com/shorts/yJy6xa4jTk4",
-          "source": "Matthew Berman",
-          "published": "2026-12-27T06:01:36+00:00",
-          "summary": "A short explainer on common prompt mistakes. Useful as a quick refresher before you coach a client's team on better prompts.",
-          "thumbnail": "https://i.ytimg.com/vi/yJy6xa4jTk4/mqdefault.jpg"
-        },
-        {
-          "title": "Matthew Berman shows a new way to prompt AI in under 3 minutes",
-          "url": "https://www.youtube.com/shorts/2iuzNvgB5OY",
-          "source": "Matthew Berman",
-          "published": "2026-12-24T22:09:39+00:00",
-          "summary": "A fast walkthrough of a different approach to writing prompts. Short enough to watch between meetings.",
-          "thumbnail": "https://i.ytimg.com/vi/2iuzNvgB5OY/mqdefault.jpg"
-        },
-        {
-          "title": "Matthew Berman keeps AI working for hours from one prompt",
-          "url": "https://www.youtube.com/shorts/dcWOc0OVKZs",
-          "source": "Matthew Berman",
-          "published": "2026-12-26T22:03:25+00:00",
-          "summary": "Shows how to set up a single prompt so an AI agent keeps going on a long task. Relevant to agent work with clients.",
-          "thumbnail": "https://i.ytimg.com/vi/dcWOc0OVKZs/mqdefault.jpg"
-        },
-        {
-          "title": "Claude builds a 3v3 multiplayer game in three prompts",
-          "url": "https://www.youtube.com/shorts/ImwWIVOLttw",
-          "source": "Matthew Berman",
-          "published": "2026-12-24T16:06:20+00:00",
-          "summary": "A hands-on demo of how far a few plain-language prompts get you with Claude. Good for showing clients what building with AI looks like.",
-          "thumbnail": "https://i.ytimg.com/vi/ImwWIVOLttw/mqdefault.jpg"
-        },
-        {
-          "title": "Matthew Berman asks whether you are overpaying for AI",
-          "url": "https://www.youtube.com/shorts/sjfjJHDqlNU",
-          "source": "Matthew Berman",
-          "published": "2026-12-25T20:05:42+00:00",
-          "summary": "A short on AI costs. Clients often ask about spend, so it is worth a look before the next budget conversation.",
-          "thumbnail": "https://i.ytimg.com/vi/sjfjJHDqlNU/mqdefault.jpg"
-        },
-        {
-          "title": "Matthew Berman tests whether AI can replace his video editors",
-          "url": "https://www.youtube.com/shorts/0rGFaMgK-5w",
-          "source": "Matthew Berman",
-          "published": "2026-12-25T22:03:13+00:00",
-          "summary": "A creator's honest check on AI for video editing. Gives you a realistic view of what these tools can do today.",
-          "thumbnail": "https://i.ytimg.com/vi/0rGFaMgK-5w/mqdefault.jpg"
-        }
-      ]
+      "items": []
     },
     {
       "key": "models",
       "title": "New models and tools",
       "items": [
         {
-          "title": "The new ChatGPT for Financial Services runs on GPT-6.3 Astra",
-          "url": "https://openai.com/index/chatgpt-financial-services-updates",
-          "source": "OpenAI",
-          "published": "2026-12-22T19:00:00+00:00",
-          "summary": "Adds company screening, better financial search and more data sources. Worth knowing if you advise banks, funds or finance teams.",
-          "thumbnail": null
-        },
-        {
-          "title": "Anthropic's claude-api skill now covers Opus 5.6 and Sonnet 5.6",
-          "url": "https://github.com/anthropics/skills/commit/719bc4d770751e89b8937629f83a2f87bcdef070",
-          "source": "Anthropic skills repo",
-          "published": "2026-12-22T19:49:57+00:00",
-          "summary": "Makes Opus 5.6 the default model in the skill and adds new SDK guides. Mainly for developers, but it confirms the current Claude lineup.",
-          "thumbnail": null
-        },
-        {
-          "title": "Google shows six ways to use Search AI for New Year resolutions",
-          "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+          "title": "Google recaps 60 of its biggest AI announcements of 2026",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
           "source": "Google",
-          "published": "2026-12-28T16:00:00+00:00",
-          "summary": "Tips for AI Mode, Search Live, Personal Intelligence and Google Flights. Consumer-focused, but a simple way to see what these features do.",
+          "published": "2026-12-29T15:00:00+00:00",
+          "summary": "A month-by-month timeline covering Gemini 4, Gemini Omni and more. Good for catching up on the year in one sitting.",
+          "thumbnail": null
+        },
+        {
+          "title": "Google lists its AI updates from December 2026",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+          "source": "Google",
+          "published": "2026-12-29T15:00:00+00:00",
+          "summary": "Google's own roundup of what shipped this month. A quick scan shows which features your clients may already have in their accounts.",
           "thumbnail": null
         }
       ]
@@ -113,43 +40,59 @@
       "title": "Tools and skills you can use",
       "items": [
         {
-          "title": "MinerU converts PDFs and Office files into text AI can read",
-          "url": "https://github.com/opendatalab/MinerU",
+          "title": "marketingskills adds Claude Code skills for SEO, copywriting and conversion work",
+          "url": "https://github.com/coreyhaines31/marketingskills",
           "source": "GitHub trending",
-          "published": "2026-12-29T07:00:01.625158+00:00",
-          "summary": "Turns messy documents into clean Markdown or JSON for AI workflows. Handy for client report packs, though setup takes some technical comfort.",
+          "published": "2026-12-31T07:22:54.126745+00:00",
+          "summary": "A set of skills for conversion, copy, SEO and analytics tasks. Useful if a client has a marketing team; installing takes a few terminal commands.",
           "thumbnail": null
         },
         {
-          "title": "Feynman is an open-source AI research agent",
-          "url": "https://github.com/Companion-Inc/feynman",
+          "title": "Agent-Reach lets your AI agent read Reddit, YouTube and Twitter",
+          "url": "https://github.com/Panniantong/Agent-Reach",
           "source": "GitHub trending",
-          "published": "2026-12-29T07:00:01.625158+00:00",
-          "summary": "A research helper you run yourself. Worth testing for background reading before client meetings.",
+          "published": "2026-12-31T07:22:54.126745+00:00",
+          "summary": "One command-line tool that searches and reads social and video sites with no API fees. Handy for market research; needs light setup.",
           "thumbnail": null
         },
         {
-          "title": "Horizon filters AI news into a personal daily radar",
-          "url": "https://github.com/Thysrael/Horizon",
+          "title": "NVIDIA SkillSpector scans AI skills for risks before you install them",
+          "url": "https://github.com/NVIDIA/SkillSpector",
           "source": "GitHub trending",
-          "published": "2026-12-29T07:00:01.625158+00:00",
-          "summary": "Pulls news into one stream with less noise. A way to build your own version of this page.",
+          "published": "2026-12-31T07:22:54.126745+00:00",
+          "summary": "Checks Claude Code and MCP skills for prompt injection and data leaks. Worth knowing when a client asks if third-party skills are safe.",
           "thumbnail": null
         },
         {
-          "title": "second-brain-cloudflare shares one memory across Claude, ChatGPT and Cursor",
-          "url": "https://github.com/rahilp/second-brain-cloudflare",
+          "title": "HeyGen's HyperFrames edits and remakes video with Claude Code",
+          "url": "https://github.com/heygen-com/hyperframes",
           "source": "GitHub trending",
-          "published": "2026-12-29T07:00:01.625158+00:00",
-          "summary": "Store notes once and recall them in any tool that supports MCP. Runs on Cloudflare's free tier, so expect some setup.",
+          "published": "2026-12-31T07:22:54.126745+00:00",
+          "summary": "Describe a video, and it writes HTML and renders an MP4. A studio app is included, so you can try it without coding.",
           "thumbnail": null
         },
         {
-          "title": "youtube-agent-skill adds eleven Claude skills for running a YouTube channel",
-          "url": "https://github.com/Jakeschincariol/youtube-agent-skill",
+          "title": "ByteDance's deer-flow runs long research and coding tasks for hours",
+          "url": "https://github.com/bytedance/deer-flow",
           "source": "GitHub trending",
-          "published": "2026-12-29T07:00:01.625158+00:00",
-          "summary": "Covers scripts, titles, thumbnails, edit lists and Shorts cutting. Free and MIT licensed; useful if a client runs a video channel.",
+          "published": "2026-12-31T07:22:54.126745+00:00",
+          "summary": "An open-source agent that researches, writes and builds over long stretches. Interesting to test for deep research, but expect a technical setup.",
+          "thumbnail": null
+        },
+        {
+          "title": "t3code controls Claude Code and Codex from any computer or phone",
+          "url": "https://github.com/pingdotgg/t3code",
+          "source": "GitHub trending",
+          "published": "2026-12-31T07:22:54.126745+00:00",
+          "summary": "Lets you start and check agent tasks away from your desk. Easy to picture for busy consultants, if Claude Code is already installed.",
+          "thumbnail": null
+        },
+        {
+          "title": "The open skills tool installs agent skills with a single npx command",
+          "url": "https://github.com/vercel-labs/skills",
+          "source": "GitHub trending",
+          "published": "2026-12-31T07:22:54.126745+00:00",
+          "summary": "A simple way to find and add skills across agents. Needs Node installed, then it takes a minute.",
           "thumbnail": null
         }
       ]
@@ -159,27 +102,27 @@
       "title": "Worth reading",
       "items": [
         {
-          "title": "Anthropic explains why it removed a fraud prevention test from Claude",
-          "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+          "title": "How LLMs work, an intuitive and visual guide",
+          "url": "https://www.jonathanlhuang.com/llms/",
           "source": "Hacker News",
-          "published": "2026-12-29T01:18:53+00:00",
-          "summary": "An official support page that drew over 260 comments. Read it first if a client asks about Claude's recent device checks.",
+          "published": "2026-12-30T16:38:29+00:00",
+          "summary": "A visual walkthrough of what happens inside a language model, with 931 points on Hacker News. A good way to explain it to clients.",
           "thumbnail": null
         },
         {
-          "title": "A tool checks whether Claude Desktop's hidden device check ran on your computer",
-          "url": "https://github.com/LayoutXML/Umber-Finch-check",
+          "title": "Reddit thread says Anthropic replaced one device check with another",
+          "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
           "source": "Hacker News",
-          "published": "2026-12-28T20:36:56+00:00",
-          "summary": "The most discussed story of the week, with over 300 comments. Skim the thread to see what users are worried about.",
+          "published": "2026-12-31T01:14:32+00:00",
+          "summary": "A follow-up to the device check story, with 441 points and over 100 comments. Skim it before a client asks.",
           "thumbnail": null
         },
         {
-          "title": "MIT Press Reader says AI is making everything sound the same",
-          "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
+          "title": "Declauding.org helps you request your Claude data",
+          "url": "https://declauding.org/",
           "source": "Hacker News",
-          "published": "2026-12-29T05:47:47+00:00",
-          "summary": "An essay on sameness in AI-written text. A useful angle when you advise clients on AI-assisted writing.",
+          "published": "2026-12-31T04:22:03+00:00",
+          "summary": "A site linked in a Hacker News thread with 229 points. Open it if clients ask what data Anthropic holds on them.",
           "thumbnail": null
         }
       ]
